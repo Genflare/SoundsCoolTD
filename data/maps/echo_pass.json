@@ -1,0 +1,35 @@
+{
+  "id": "echo_pass",
+  "name": "Echo Pass",
+  "serpentine": {
+    "zone_size": [
+      30,
+      12
+    ],
+    "columns": 4,
+    "slots": 8,
+    "gap": [
+      4,
+      4
+    ],
+    "margin": [
+      2,
+      2
+    ],
+    "entry_row": 0.27,
+    "exit_row": 0.73,
+    "turn_inset": 0.18,
+    "obstacles": [
+      {
+        "along": 0.17,
+        "from": "top",
+        "cells": 3
+      },
+      {
+        "along": 0.31,
+        "from": "bottom",
+        "cells": 2
+      }
+    ]
+  }
+}

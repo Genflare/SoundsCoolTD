@@ -1,0 +1,28 @@
+{
+  "id": "rime_spire",
+  "name": "Rime Spire",
+  "role": "Anti-air slow",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "damage": 78,
+  "damage_base": 72,
+  "damage_dice": 1,
+  "damage_sides": 11,
+  "cooldown": 0.95,
+  "range": 6.15,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 2,
+  "upgrade": {
+    "cost": 280,
+    "damage": 776,
+    "damage_base": 750,
+    "damage_dice": 1,
+    "damage_sides": 51,
+    "cooldown": 1.8,
+    "range": 6.25,
+    "damage_type": "magic"
+  }
+}

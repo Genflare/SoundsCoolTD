@@ -1,0 +1,19 @@
+{
+  "id": "pearl_couriers_starter",
+  "name": "Pearl Slinger",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 11,
+  "range": 5.63,
+  "damage": 22.3,
+  "cooldown": 0.435,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 229,
+    "range": 6.43,
+    "damage": 256.19,
+    "cooldown": 0.161
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "basalt_foundry_air",
+  "name": "Foundry Flak",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 48,
+  "range": 8.45,
+  "damage": 104,
+  "cooldown": 0.395,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 284,
+    "range": 7.82,
+    "damage": 381.6,
+    "cooldown": 0.201
+  }
+}

@@ -1,0 +1,713 @@
+[gd_scene load_steps=35 format=3]
+
+[sub_resource type="BoxMesh" id="Mesh_0"]
+size = Vector3(0.999, 0.15, 0.999)
+
+[sub_resource type="StandardMaterial3D" id="Material_stone"]
+albedo_color = Color(0.30588, 0.25098, 0.22353, 1)
+roughness = 0.79
+metallic = 0.06
+
+[sub_resource type="BoxMesh" id="Mesh_2"]
+size = Vector3(0.8325, 0.07, 0.7992)
+
+[sub_resource type="StandardMaterial3D" id="Material_enamel"]
+albedo_color = Color(0.70588, 0.4902, 0.32941, 1)
+roughness = 0.79
+metallic = 0.06
+
+[sub_resource type="BoxMesh" id="Mesh_4"]
+size = Vector3(0.5883, 0.3741, 0.5328)
+
+[sub_resource type="BoxMesh" id="Mesh_5"]
+size = Vector3(0.6882, 0.08, 0.555)
+
+[sub_resource type="BoxMesh" id="Mesh_6"]
+size = Vector3(0.076, 0.1827, 0.066)
+
+[sub_resource type="StandardMaterial3D" id="Material_metal"]
+albedo_color = Color(0.63922, 0.58824, 0.46667, 1)
+roughness = 0.79
+metallic = 0.41
+
+[sub_resource type="BoxMesh" id="Mesh_8"]
+size = Vector3(0.076, 0.1827, 0.066)
+
+[sub_resource type="BoxMesh" id="Mesh_9"]
+size = Vector3(0.2356, 0.2232, 0.7688)
+
+[sub_resource type="BoxMesh" id="Mesh_10"]
+size = Vector3(0.5332, 0.093, 0.11656)
+
+[sub_resource type="BoxMesh" id="Mesh_11"]
+size = Vector3(0.03472, 0.03472, 0.5208)
+
+[sub_resource type="StandardMaterial3D" id="Material_light"]
+albedo_color = Color(1, 0.79216, 0.52941, 1)
+roughness = 0.79
+metallic = 0.06
+emission_enabled = true
+emission = Color(1, 0.79216, 0.52941, 1)
+emission_energy_multiplier = 0.42
+
+[sub_resource type="BoxMesh" id="Mesh_13"]
+size = Vector3(0.5332, 0.093, 0.11656)
+
+[sub_resource type="BoxMesh" id="Mesh_14"]
+size = Vector3(0.03472, 0.03472, 0.5208)
+
+[sub_resource type="CylinderMesh" id="Mesh_15"]
+top_radius = 0
+bottom_radius = 0.095
+height = 0.116
+radial_segments = 5
+rings = 0
+
+[sub_resource type="StandardMaterial3D" id="Material_champagne"]
+albedo_color = Color(0.97255, 0.87059, 0.66667, 1)
+roughness = 0.79
+metallic = 0.06
+emission_enabled = true
+emission = Color(0.97255, 0.87059, 0.66667, 1)
+emission_energy_multiplier = 0.42
+
+[sub_resource type="CylinderMesh" id="Mesh_17"]
+top_radius = 0.095
+bottom_radius = 0
+height = 0.072
+radial_segments = 5
+rings = 0
+
+[sub_resource type="BoxMesh" id="Mesh_18"]
+size = Vector3(0.061, 0.3393, 0.22)
+
+[sub_resource type="BoxMesh" id="Mesh_19"]
+size = Vector3(0.061, 0.3393, 0.22)
+
+[sub_resource type="TorusMesh" id="Mesh_20"]
+inner_radius = 0.4332
+outer_radius = 0.4662
+rings = 10
+ring_segments = 5
+
+[sub_resource type="StandardMaterial3D" id="Material_gold"]
+albedo_color = Color(0.93725, 0.72549, 0.42745, 1)
+roughness = 0.79
+metallic = 0.06
+
+[sub_resource type="CylinderMesh" id="Mesh_22"]
+top_radius = 0
+bottom_radius = 0.054
+height = 0.1276
+radial_segments = 5
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Mesh_23"]
+top_radius = 0.054
+bottom_radius = 0
+height = 0.0792
+radial_segments = 5
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Mesh_24"]
+top_radius = 0
+bottom_radius = 0.054
+height = 0.14964
+radial_segments = 5
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Mesh_25"]
+top_radius = 0.054
+bottom_radius = 0
+height = 0.09288
+radial_segments = 5
+rings = 0
+
+[sub_resource type="Animation" id="Animation_RESET"]
+resource_name = "RESET"
+length = 0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model/Aim/Idle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Model/Aim/Idle/Motion:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Model/Aim/Idle/Motion:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Model/Aim/Idle/Motion:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Model/Aim/Idle/Motion/Flash:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Model/UpgradeTrim:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_idle"]
+resource_name = "idle"
+length = 3
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model/Aim/Idle/Motion:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Model/Aim/Idle/Motion:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Model/Aim/Idle/Motion:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Model/Aim/Idle/Motion/Flash:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Model/Aim/Idle:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1.41, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.027, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_idle_upgraded"]
+resource_name = "idle_upgraded"
+length = 2.5
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model/Aim/Idle/Motion:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Model/Aim/Idle/Motion:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Model/Aim/Idle/Motion:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Model/Aim/Idle/Motion/Flash:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Model/Aim/Idle:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1.175, 2.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.0324, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fire"]
+resource_name = "fire"
+length = 0.37
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model/UpgradeTrim:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Model/Aim/Idle/Motion:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.0814, 0.2146, 0.37),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0.0896), Vector3(0, 0, -0.01165), Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Model/Aim/Idle/Motion:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.0814, 0.2146, 0.37),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.0736, 0.432, -0.1408), Vector3(0.00957, -0.05616, 0.0183), Vector3(0, 0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Model/Aim/Idle/Motion:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.0814, 0.37),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(1.04, 0.93, 1.04), Vector3(1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Model/Aim/Idle/Motion/Flash:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.0724, 0.1221),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_fire_upgraded"]
+resource_name = "fire_upgraded"
+length = 0.34534
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model/UpgradeTrim:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Model/Aim/Idle/Motion:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.07598, 0.2003, 0.34534),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0.10483), Vector3(0, 0, -0.01165), Vector3(0, 0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Model/Aim/Idle/Motion:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.07598, 0.2003, 0.34534),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.08611, 0.50544, -0.16474), Vector3(0.00957, -0.05616, 0.0183), Vector3(0, 0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Model/Aim/Idle/Motion:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.07598, 0.34534),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(1.0468, 0.9181, 1.0468), Vector3(1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Model/Aim/Idle/Motion/Flash:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.06698, 0.11396),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_build"]
+resource_name = "build"
+length = 0.36
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2268, 0.36),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.82, 0.25, 0.82), Vector3(1.04, 1.027, 1.04), Vector3(1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_upgrade"]
+resource_name = "upgrade"
+length = 0.63
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2142, 0.63),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(1.035, 1.057, 1.035), Vector3(1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model/UpgradeTrim:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3339, 0.63),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.41, 0.17, 0.41), Vector3(1.09, 1.14, 1.09), Vector3(1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="Library_tower"]
+_data = {
+"RESET": SubResource("Animation_RESET"),
+"idle": SubResource("Animation_idle"),
+"idle_upgraded": SubResource("Animation_idle_upgraded"),
+"fire": SubResource("Animation_fire"),
+"fire_upgraded": SubResource("Animation_fire_upgraded"),
+"build": SubResource("Animation_build"),
+"upgrade": SubResource("Animation_upgrade"),
+}
+
+[node name="BrassAviarySpecialty" type="Node3D"]
+metadata/tower_id = "brass_aviary_specialty"
+metadata/shot_color = Color(1, 0.79216, 0.52941, 1)
+
+[node name="Model" type="Node3D" parent="."]
+
+[node name="BasePlate" type="MeshInstance3D" parent="Model"]
+position = Vector3(0, 0.075, 0)
+material_override = SubResource("Material_stone")
+mesh = SubResource("Mesh_0")
+
+[node name="Seat" type="MeshInstance3D" parent="Model"]
+position = Vector3(0, 0.17, 0)
+material_override = SubResource("Material_enamel")
+mesh = SubResource("Mesh_2")
+
+[node name="Pedestal" type="MeshInstance3D" parent="Model"]
+position = Vector3(0, 0.398, 0)
+material_override = SubResource("Material_stone")
+mesh = SubResource("Mesh_4")
+
+[node name="Collar" type="MeshInstance3D" parent="Model"]
+position = Vector3(0, 0.5481, 0)
+material_override = SubResource("Material_enamel")
+mesh = SubResource("Mesh_5")
+
+[node name="LeftPillar" type="MeshInstance3D" parent="Model"]
+position = Vector3(-0.2331, 0.2871, 0.222)
+material_override = SubResource("Material_metal")
+mesh = SubResource("Mesh_6")
+
+[node name="RightPillar" type="MeshInstance3D" parent="Model"]
+position = Vector3(0.2331, 0.2871, 0.222)
+material_override = SubResource("Material_metal")
+mesh = SubResource("Mesh_8")
+
+[node name="Aim" type="Node3D" parent="Model"]
+position = Vector3(0, 0.6264, 0)
+
+[node name="Idle" type="Node3D" parent="Model/Aim"]
+
+[node name="Motion" type="Node3D" parent="Model/Aim/Idle"]
+
+[node name="Stock" type="MeshInstance3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(0, 0.1612, -0.1364)
+material_override = SubResource("Material_metal")
+mesh = SubResource("Mesh_9")
+
+[node name="BowL" type="MeshInstance3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(-0.248, 0.2852, -0.2356)
+rotation = Vector3(0, -0.3, 0)
+material_override = SubResource("Material_enamel")
+mesh = SubResource("Mesh_10")
+
+[node name="StringL" type="MeshInstance3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(-0.186, 0.31, 0.0248)
+rotation = Vector3(0, 0.48, 0)
+material_override = SubResource("Material_light")
+mesh = SubResource("Mesh_11")
+
+[node name="BowR" type="MeshInstance3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(0.248, 0.2852, -0.2356)
+rotation = Vector3(0, 0.3, 0)
+material_override = SubResource("Material_enamel")
+mesh = SubResource("Mesh_13")
+
+[node name="StringR" type="MeshInstance3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(0.186, 0.31, 0.0248)
+rotation = Vector3(0, -0.48, 0)
+material_override = SubResource("Material_light")
+mesh = SubResource("Mesh_14")
+
+[node name="Muzzle" type="Node3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(0, 0.2976, -0.5456)
+
+[node name="Flash" type="Node3D" parent="Model/Aim/Idle/Motion"]
+position = Vector3(0, 0.2976, -0.5456)
+visible = false
+
+[node name="FiringCrystal" type="Node3D" parent="Model/Aim/Idle/Motion/Flash"]
+
+[node name="Point" type="MeshInstance3D" parent="Model/Aim/Idle/Motion/Flash/FiringCrystal"]
+position = Vector3(0, 0.042, 0)
+material_override = SubResource("Material_champagne")
+mesh = SubResource("Mesh_15")
+
+[node name="Shoulder" type="MeshInstance3D" parent="Model/Aim/Idle/Motion/Flash/FiringCrystal"]
+position = Vector3(0, -0.052, 0)
+material_override = SubResource("Material_champagne")
+mesh = SubResource("Mesh_17")
+
+[node name="Brace0" type="MeshInstance3D" parent="Model"]
+position = Vector3(-0.3108, 0.2958, 0.14)
+rotation = Vector3(0, 0, -0.27)
+material_override = SubResource("Material_enamel")
+mesh = SubResource("Mesh_18")
+
+[node name="Brace1" type="MeshInstance3D" parent="Model"]
+position = Vector3(0.3108, 0.2958, 0.14)
+rotation = Vector3(0, 0, 0.27)
+material_override = SubResource("Material_enamel")
+mesh = SubResource("Mesh_19")
+
+[node name="UpgradeTrim" type="Node3D" parent="Model"]
+visible = false
+
+[node name="UpgradeSeal" type="MeshInstance3D" parent="Model/UpgradeTrim"]
+position = Vector3(0, 0.19, 0)
+material_override = SubResource("Material_gold")
+mesh = SubResource("Mesh_20")
+
+[node name="UpgradeMarker0" type="Node3D" parent="Model/UpgradeTrim"]
+position = Vector3(0.28256, 0.3, 0.28256)
+
+[node name="Point" type="MeshInstance3D" parent="Model/UpgradeTrim/UpgradeMarker0"]
+position = Vector3(0, 0.0462, 0)
+material_override = SubResource("Material_champagne")
+mesh = SubResource("Mesh_22")
+
+[node name="Shoulder" type="MeshInstance3D" parent="Model/UpgradeTrim/UpgradeMarker0"]
+position = Vector3(0, -0.0572, 0)
+material_override = SubResource("Material_champagne")
+mesh = SubResource("Mesh_23")
+
+[node name="UpgradeMarker1" type="Node3D" parent="Model/UpgradeTrim"]
+position = Vector3(-0.39881, 0.3, 0.02509)
+
+[node name="Point" type="MeshInstance3D" parent="Model/UpgradeTrim/UpgradeMarker1"]
+position = Vector3(0, 0.05418, 0)
+material_override = SubResource("Material_champagne")
+mesh = SubResource("Mesh_24")
+
+[node name="Shoulder" type="MeshInstance3D" parent="Model/UpgradeTrim/UpgradeMarker1"]
+position = Vector3(0, -0.06708, 0)
+material_override = SubResource("Material_champagne")
+mesh = SubResource("Mesh_25")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = { "" : SubResource("Library_tower") }

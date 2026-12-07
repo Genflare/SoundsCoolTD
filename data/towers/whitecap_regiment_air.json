@@ -1,0 +1,19 @@
+{
+  "id": "whitecap_regiment_air",
+  "name": "Gullpost",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 40,
+  "range": 6.2,
+  "damage": 44.6,
+  "cooldown": 0.36,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 266,
+    "range": 7.4,
+    "damage": 401.4,
+    "cooldown": 0.184
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "indigo_ferrymen_starter",
+  "name": "Tide Wire",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 8,
+  "range": 4.93,
+  "damage": 17.64,
+  "cooldown": 0.57,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 175,
+    "range": 5.73,
+    "damage": 299.88,
+    "cooldown": 0.211,
+    "chain": 1
+  }
+}

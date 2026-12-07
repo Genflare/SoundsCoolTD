@@ -1,0 +1,22 @@
+{
+  "id": "amber_surveyors_air",
+  "name": "Signal Kite",
+  "role": "Slows flyers within range",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 48,
+  "range": 7.62,
+  "damage": 64.32,
+  "cooldown": 0.64,
+  "damage_type": "magic",
+  "slow": 0.32,
+  "slow_time": 1.9,
+  "upgrade": {
+    "cost": 230,
+    "range": 8.82,
+    "damage": 578.88,
+    "cooldown": 0.326,
+    "slow": 0.41
+  }
+}

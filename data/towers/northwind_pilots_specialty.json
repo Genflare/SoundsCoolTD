@@ -1,0 +1,23 @@
+{
+  "id": "northwind_pilots_specialty",
+  "name": "Snowdown Battery",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 46,
+  "range": 6.05,
+  "damage": 118.0,
+  "cooldown": 0.605,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 333,
+    "range": 6.13,
+    "damage": 364.86,
+    "cooldown": 0.309,
+    "chain": 2
+  }
+}

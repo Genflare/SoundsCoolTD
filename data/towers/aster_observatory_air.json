@@ -1,0 +1,22 @@
+{
+  "id": "aster_observatory_air",
+  "name": "Starhook",
+  "role": "Slows flyers within range",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 52,
+  "range": 7.83,
+  "damage": 71.36,
+  "cooldown": 0.71,
+  "damage_type": "magic",
+  "slow": 0.32,
+  "slow_time": 1.9,
+  "upgrade": {
+    "cost": 266,
+    "range": 9.03,
+    "damage": 642.24,
+    "cooldown": 0.362,
+    "slow": 0.41
+  }
+}

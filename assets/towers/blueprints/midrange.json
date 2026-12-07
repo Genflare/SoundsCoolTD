@@ -1,0 +1,660 @@
+[
+  {
+    "id": "grey_crucible_air",
+    "form": "battery",
+    "detail": "teeth",
+    "colors": ["#272B30", "#4E5157", "#B7A078", "#FFD882"],
+    "proportions": [1.03, 1.03, 1.19],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.286, 0.232],
+      "idle": [2.36, 0.029],
+      "build": 0.29,
+      "upgrade": 0.48
+    }
+  },
+  {
+    "id": "basalt_foundry_starter",
+    "form": "brazier",
+    "detail": "vents",
+    "colors": ["#272831", "#463D48", "#A35A4F", "#FFC27B"],
+    "proportions": [1.09, 0.8, 1.25],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.228, 0.209],
+      "idle": [2.57, 0.041],
+      "build": 0.23,
+      "upgrade": 0.48
+    }
+  },
+  {
+    "id": "basalt_foundry_specialty",
+    "form": "howitzer",
+    "detail": "braces",
+    "colors": ["#22212A", "#3F3947", "#C87347", "#FFD6AF"],
+    "proportions": [1.12, 0.91, 1.27],
+    "motion": {
+      "style": "windup",
+      "fire": [0.394, 0.329],
+      "idle": [3.35, 0.021],
+      "build": 0.38,
+      "upgrade": 0.66
+    }
+  },
+  {
+    "id": "basalt_foundry_air",
+    "form": "array",
+    "detail": "rivet",
+    "colors": ["#211D29", "#515368", "#A49DAF", "#B6E5FF"],
+    "proportions": [0.86, 1.15, 1.03],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.174, 0.119],
+      "idle": [1.67, 0.042],
+      "build": 0.21,
+      "upgrade": 0.39
+    }
+  },
+  {
+    "id": "saltstone_legion_starter",
+    "form": "cradle",
+    "detail": "straps",
+    "colors": ["#303D40", "#4E6666", "#A3BAA0", "#D9F5C5"],
+    "proportions": [1.04, 0.83, 1.17],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.25, 0.214],
+      "idle": [2.13, 0.033],
+      "build": 0.3,
+      "upgrade": 0.47
+    }
+  },
+  {
+    "id": "saltstone_legion_specialty",
+    "form": "dish",
+    "detail": "crystal",
+    "colors": ["#223D4B", "#43616E", "#6DB2AB", "#A7FFEB"],
+    "proportions": [0.91, 1.06, 1.26],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.292, 0.147],
+      "idle": [3.06, 0.036],
+      "build": 0.25,
+      "upgrade": 0.51
+    }
+  },
+  {
+    "id": "saltstone_legion_air",
+    "form": "obelisk",
+    "detail": "vanes",
+    "colors": ["#243D48", "#52777B", "#9BBCC3", "#D7F6F9"],
+    "proportions": [0.77, 1.28, 0.85],
+    "motion": {
+      "style": "lift",
+      "fire": [0.358, 0.182],
+      "idle": [2.66, 0.049],
+      "build": 0.28,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "kilnrail_company_starter",
+    "form": "relay",
+    "detail": "rail",
+    "colors": ["#31272B", "#5A4B4C", "#BE7250", "#FFBD75"],
+    "proportions": [0.92, 0.93, 1.11],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.207, 0.193],
+      "idle": [2.41, 0.023],
+      "build": 0.19,
+      "upgrade": 0.37
+    }
+  },
+  {
+    "id": "kilnrail_company_specialty",
+    "form": "battery",
+    "detail": "cables",
+    "colors": ["#332729", "#5A5149", "#CD9064", "#FFE4A2"],
+    "proportions": [1.08, 0.95, 1.17],
+    "motion": {
+      "style": "spin",
+      "fire": [0.302, 0.164],
+      "idle": [2.06, 0.035],
+      "build": 0.28,
+      "upgrade": 0.52
+    }
+  },
+  {
+    "id": "kilnrail_company_air",
+    "form": "beacon",
+    "detail": "rail",
+    "colors": ["#2D2229", "#60454B", "#B76555", "#FFBA9B"],
+    "proportions": [0.85, 1.19, 1.06],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.337, 0.159],
+      "idle": [2.85, 0.047],
+      "build": 0.31,
+      "upgrade": 0.57
+    }
+  },
+  {
+    "id": "rust_orchard_starter",
+    "form": "brazier",
+    "detail": "rings",
+    "colors": ["#3B2829", "#704A40", "#B96641", "#FFC086"],
+    "proportions": [1.02, 0.87, 0.92],
+    "motion": {
+      "style": "spin",
+      "fire": [0.178, 0.141],
+      "idle": [2.81, 0.064],
+      "build": 0.23,
+      "upgrade": 0.42
+    }
+  },
+  {
+    "id": "rust_orchard_specialty",
+    "form": "ballista",
+    "detail": "braces",
+    "colors": ["#3A2926", "#684536", "#C28456", "#FFD3A0"],
+    "proportions": [1.07, 1.12, 1.24],
+    "motion": {
+      "style": "windup",
+      "fire": [0.284, 0.259],
+      "idle": [3.26, 0.03],
+      "build": 0.33,
+      "upgrade": 0.59
+    }
+  },
+  {
+    "id": "rust_orchard_air",
+    "form": "harp",
+    "detail": "vanes",
+    "colors": ["#35292A", "#654742", "#B97859", "#FFF0AE"],
+    "proportions": [0.96, 1.17, 1.22],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.273, 0.171],
+      "idle": [1.95, 0.052],
+      "build": 0.27,
+      "upgrade": 0.46
+    }
+  },
+  {
+    "id": "sunken_bells_starter",
+    "form": "cradle",
+    "detail": "rings",
+    "colors": ["#242E3B", "#45555E", "#8A7057", "#FFE0A5"],
+    "proportions": [1, 0.88, 1.2],
+    "motion": {
+      "style": "lift",
+      "fire": [0.219, 0.216],
+      "idle": [3.09, 0.037],
+      "build": 0.31,
+      "upgrade": 0.54
+    }
+  },
+  {
+    "id": "sunken_bells_specialty",
+    "form": "coil",
+    "detail": "runes",
+    "colors": ["#263744", "#4B666A", "#B29864", "#98FFF0"],
+    "proportions": [0.96, 1.12, 0.96],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.335, 0.227],
+      "idle": [3.71, 0.057],
+      "build": 0.34,
+      "upgrade": 0.62
+    }
+  },
+  {
+    "id": "sunken_bells_air",
+    "form": "harp",
+    "detail": "braces",
+    "colors": ["#202E38", "#59676A", "#AA8658", "#FFE3BD"],
+    "proportions": [0.88, 1.29, 1.02],
+    "motion": {
+      "style": "lift",
+      "fire": [0.363, 0.152],
+      "idle": [3.51, 0.044],
+      "build": 0.31,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "ochre_jackals_starter",
+    "form": "brazier",
+    "detail": "straps",
+    "colors": ["#3F2E28", "#80533B", "#D08751", "#FFC984"],
+    "proportions": [1.1, 0.76, 1.21],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.202, 0.176],
+      "idle": [2.48, 0.025],
+      "build": 0.24,
+      "upgrade": 0.48
+    }
+  },
+  {
+    "id": "ochre_jackals_specialty",
+    "form": "ballista",
+    "detail": "teeth",
+    "colors": ["#3A2627", "#634048", "#CB7853", "#FFE0A0"],
+    "proportions": [1.09, 1.13, 1.28],
+    "motion": {
+      "style": "windup",
+      "fire": [0.304, 0.324],
+      "idle": [3.28, 0.02],
+      "build": 0.39,
+      "upgrade": 0.64
+    }
+  },
+  {
+    "id": "ochre_jackals_air",
+    "form": "dish",
+    "detail": "vents",
+    "colors": ["#443325", "#836A4C", "#DEAF6C", "#FFF1B1"],
+    "proportions": [1.04, 1.04, 1.13],
+    "motion": {
+      "style": "spin",
+      "fire": [0.298, 0.182],
+      "idle": [2.73, 0.046],
+      "build": 0.26,
+      "upgrade": 0.5
+    }
+  },
+  {
+    "id": "snowwell_circle_starter",
+    "form": "beacon",
+    "detail": "runes",
+    "colors": ["#27374A", "#516D82", "#82A9C2", "#9EEBFF"],
+    "proportions": [0.83, 1.12, 0.95],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.237, 0.114],
+      "idle": [3, 0.045],
+      "build": 0.23,
+      "upgrade": 0.45
+    }
+  },
+  {
+    "id": "snowwell_circle_specialty",
+    "form": "dish",
+    "detail": "teeth",
+    "colors": ["#233A4F", "#4A748C", "#B0DCE7", "#C0F7FF"],
+    "proportions": [1.12, 0.77, 1.24],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.319, 0.189],
+      "idle": [2.27, 0.028],
+      "build": 0.3,
+      "upgrade": 0.56
+    }
+  },
+  {
+    "id": "snowwell_circle_air",
+    "form": "array",
+    "detail": "fins",
+    "colors": ["#27394E", "#476A83", "#90B2D2", "#CDF4FF"],
+    "proportions": [0.81, 1.22, 1.17],
+    "motion": {
+      "style": "spin",
+      "fire": [0.381, 0.204],
+      "idle": [2.59, 0.055],
+      "build": 0.29,
+      "upgrade": 0.54
+    }
+  },
+  {
+    "id": "moss_oath_starter",
+    "form": "obelisk",
+    "detail": "runes",
+    "colors": ["#293A32", "#52694E", "#91A768", "#DCFFB1"],
+    "proportions": [0.83, 1.21, 0.84],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.205, 0.111],
+      "idle": [3.68, 0.049],
+      "build": 0.24,
+      "upgrade": 0.46
+    }
+  },
+  {
+    "id": "moss_oath_specialty",
+    "form": "battery",
+    "detail": "crystal",
+    "colors": ["#302B2A", "#5D6E45", "#B39567", "#DBFF91"],
+    "proportions": [1.06, 0.91, 1.15],
+    "motion": {
+      "style": "spin",
+      "fire": [0.311, 0.189],
+      "idle": [2.92, 0.035],
+      "build": 0.34,
+      "upgrade": 0.57
+    }
+  },
+  {
+    "id": "moss_oath_air",
+    "form": "beacon",
+    "detail": "crystal",
+    "colors": ["#2D3F33", "#526854", "#8DA368", "#E3FFA4"],
+    "proportions": [0.75, 1.13, 0.91],
+    "motion": {
+      "style": "lift",
+      "fire": [0.133, 0.101],
+      "idle": [1.81, 0.067],
+      "build": 0.18,
+      "upgrade": 0.32
+    }
+  },
+  {
+    "id": "pale_fen_coven_starter",
+    "form": "brazier",
+    "detail": "cables",
+    "colors": ["#2C2C3E", "#4F4B67", "#B3A3B6", "#FFD49D"],
+    "proportions": [0.81, 0.94, 0.89],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.181, 0.162],
+      "idle": [2.39, 0.045],
+      "build": 0.22,
+      "upgrade": 0.36
+    }
+  },
+  {
+    "id": "pale_fen_coven_specialty",
+    "form": "cradle",
+    "detail": "vents",
+    "colors": ["#262B3A", "#46575A", "#817B9B", "#D3D8FF"],
+    "proportions": [1.08, 0.81, 1.15],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.316, 0.221],
+      "idle": [3.64, 0.053],
+      "build": 0.31,
+      "upgrade": 0.58
+    }
+  },
+  {
+    "id": "pale_fen_coven_air",
+    "form": "obelisk",
+    "detail": "crystal",
+    "colors": ["#342F48", "#524974", "#A69EC9", "#EBE8FF"],
+    "proportions": [0.73, 1.31, 0.79],
+    "motion": {
+      "style": "windup",
+      "fire": [0.32, 0.153],
+      "idle": [2.72, 0.057],
+      "build": 0.27,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "moonwater_company_starter",
+    "form": "relay",
+    "detail": "fins",
+    "colors": ["#27394E", "#49687F", "#8BB8CA", "#9FF4F5"],
+    "proportions": [0.76, 1.19, 0.82],
+    "motion": {
+      "style": "lift",
+      "fire": [0.203, 0.145],
+      "idle": [2.18, 0.039],
+      "build": 0.24,
+      "upgrade": 0.46
+    }
+  },
+  {
+    "id": "moonwater_company_specialty",
+    "form": "coil",
+    "detail": "crystal",
+    "colors": ["#283C58", "#506589", "#9FAACE", "#C1C4FF"],
+    "proportions": [0.96, 1.05, 1.07],
+    "motion": {
+      "style": "spin",
+      "fire": [0.332, 0.243],
+      "idle": [2.5, 0.061],
+      "build": 0.29,
+      "upgrade": 0.54
+    }
+  },
+  {
+    "id": "moonwater_company_air",
+    "form": "harp",
+    "detail": "rail",
+    "colors": ["#283649", "#5F6982", "#A5BCD9", "#C9E8FF"],
+    "proportions": [0.92, 1.27, 1.01],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.373, 0.192],
+      "idle": [3.18, 0.036],
+      "build": 0.32,
+      "upgrade": 0.58
+    }
+  },
+  {
+    "id": "glacial_cartographers_starter",
+    "form": "relay",
+    "detail": "braces",
+    "colors": ["#303747", "#5D7186", "#B9D4E3", "#B9F9F7"],
+    "proportions": [0.74, 1.27, 0.84],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.225, 0.107],
+      "idle": [2.74, 0.031],
+      "build": 0.23,
+      "upgrade": 0.44
+    }
+  },
+  {
+    "id": "glacial_cartographers_specialty",
+    "form": "dish",
+    "detail": "straps",
+    "colors": ["#29394F", "#526C8A", "#97B6D7", "#E1F5FF"],
+    "proportions": [0.91, 1.13, 1.26],
+    "motion": {
+      "style": "windup",
+      "fire": [0.289, 0.257],
+      "idle": [3.19, 0.027],
+      "build": 0.31,
+      "upgrade": 0.62
+    }
+  },
+  {
+    "id": "glacial_cartographers_air",
+    "form": "array",
+    "detail": "crystal",
+    "colors": ["#25364E", "#596C89", "#AAB8D6", "#D3E8FF"],
+    "proportions": [0.86, 1.18, 1.13],
+    "motion": {
+      "style": "spin",
+      "fire": [0.188, 0.129],
+      "idle": [1.76, 0.047],
+      "build": 0.22,
+      "upgrade": 0.41
+    }
+  },
+  {
+    "id": "obsidian_physicians_starter",
+    "form": "obelisk",
+    "detail": "fins",
+    "colors": ["#262532", "#454450", "#B193A7", "#FFD4EC"],
+    "proportions": [0.74, 1.23, 0.75],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.197, 0.133],
+      "idle": [2.44, 0.025],
+      "build": 0.24,
+      "upgrade": 0.43
+    }
+  },
+  {
+    "id": "obsidian_physicians_specialty",
+    "form": "ballista",
+    "detail": "rail",
+    "colors": ["#22212F", "#4D4A61", "#927DAB", "#DDD2FF"],
+    "proportions": [0.81, 0.89, 1.16],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.16, 0.096],
+      "idle": [1.78, 0.031],
+      "build": 0.19,
+      "upgrade": 0.33
+    }
+  },
+  {
+    "id": "obsidian_physicians_air",
+    "form": "dish",
+    "detail": "rings",
+    "colors": ["#221F2D", "#483A58", "#AC86B1", "#FFD9F6"],
+    "proportions": [0.88, 1.21, 1.22],
+    "motion": {
+      "style": "windup",
+      "fire": [0.406, 0.208],
+      "idle": [3.41, 0.018],
+      "build": 0.33,
+      "upgrade": 0.57
+    }
+  },
+  {
+    "id": "quiet_briar_starter",
+    "form": "array",
+    "detail": "teeth",
+    "colors": ["#2D352D", "#5A6750", "#A7985C", "#DEF2B2"],
+    "proportions": [1.09, 0.82, 0.86],
+    "motion": {
+      "style": "lift",
+      "fire": [0.231, 0.121],
+      "idle": [3.2, 0.042],
+      "build": 0.25,
+      "upgrade": 0.48
+    }
+  },
+  {
+    "id": "quiet_briar_specialty",
+    "form": "howitzer",
+    "detail": "cables",
+    "colors": ["#35312B", "#58604F", "#A9814C", "#FFEBA9"],
+    "proportions": [1.04, 0.94, 1.26],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.397, 0.305],
+      "idle": [3.42, 0.027],
+      "build": 0.37,
+      "upgrade": 0.65
+    }
+  },
+  {
+    "id": "quiet_briar_air",
+    "form": "harp",
+    "detail": "vents",
+    "colors": ["#2A3D36", "#54695C", "#B9A97A", "#F6EDB8"],
+    "proportions": [0.93, 1.15, 1.19],
+    "motion": {
+      "style": "spin",
+      "fire": [0.249, 0.146],
+      "idle": [2.11, 0.069],
+      "build": 0.25,
+      "upgrade": 0.47
+    }
+  },
+  {
+    "id": "vesper_ring_starter",
+    "form": "beacon",
+    "detail": "rings",
+    "colors": ["#2E2A43", "#53466D", "#C17EA6", "#FFDEEA"],
+    "proportions": [0.75, 1, 0.79],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.167, 0.127],
+      "idle": [2.38, 0.058],
+      "build": 0.19,
+      "upgrade": 0.4
+    }
+  },
+  {
+    "id": "vesper_ring_specialty",
+    "form": "obelisk",
+    "detail": "rings",
+    "colors": ["#262335", "#50445D", "#AB968B", "#EFCDF4"],
+    "proportions": [0.96, 1.19, 1.09],
+    "motion": {
+      "style": "spin",
+      "fire": [0.32, 0.184],
+      "idle": [3.62, 0.045],
+      "build": 0.33,
+      "upgrade": 0.57
+    }
+  },
+  {
+    "id": "vesper_ring_air",
+    "form": "relay",
+    "detail": "vanes",
+    "colors": ["#2D2C47", "#545675", "#AE9DBD", "#F8D4FF"],
+    "proportions": [0.82, 1.28, 0.93],
+    "motion": {
+      "style": "lift",
+      "fire": [0.318, 0.162],
+      "idle": [2.8, 0.072],
+      "build": 0.27,
+      "upgrade": 0.5
+    }
+  },
+  {
+    "id": "whitewater_order_starter",
+    "form": "coil",
+    "detail": "fins",
+    "colors": ["#2B424E", "#557989", "#A5CAD2", "#BCFFF7"],
+    "proportions": [0.88, 1.06, 1.04],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.212, 0.135],
+      "idle": [2.76, 0.04],
+      "build": 0.24,
+      "upgrade": 0.46
+    }
+  },
+  {
+    "id": "whitewater_order_specialty",
+    "form": "howitzer",
+    "detail": "straps",
+    "colors": ["#274052", "#4A6472", "#B1B094", "#D8F3F9"],
+    "proportions": [1.11, 0.85, 1.27],
+    "motion": {
+      "style": "windup",
+      "fire": [0.423, 0.334],
+      "idle": [3.74, 0.022],
+      "build": 0.4,
+      "upgrade": 0.67
+    }
+  },
+  {
+    "id": "whitewater_order_air",
+    "form": "harp",
+    "detail": "rings",
+    "colors": ["#253946", "#4C7484", "#A5C6C9", "#C9FAFF"],
+    "proportions": [0.86, 1.3, 1.07],
+    "motion": {
+      "style": "lift",
+      "fire": [0.371, 0.188],
+      "idle": [2.86, 0.056],
+      "build": 0.31,
+      "upgrade": 0.59
+    }
+  },
+  {
+    "id": "still_archive_starter",
+    "form": "beacon",
+    "detail": "straps",
+    "colors": ["#2B303C", "#535E69", "#B9A48A", "#FFE2A7"],
+    "proportions": [0.92, 0.98, 0.91],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.184, 0.129],
+      "idle": [3.85, 0.024],
+      "build": 0.24,
+      "upgrade": 0.53
+    }
+  }
+]

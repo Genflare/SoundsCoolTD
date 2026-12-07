@@ -1,0 +1,26 @@
+{
+  "id": "boltpost",
+  "name": "Boltpost",
+  "role": "Fast single-target bolts",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 8,
+  "damage": 15,
+  "damage_base": 14,
+  "damage_dice": 1,
+  "damage_sides": 1,
+  "cooldown": 0.45,
+  "range": 6.25,
+  "damage_type": "chaos",
+  "upgrade": {
+    "cost": 150,
+    "damage": 131,
+    "damage_base": 120,
+    "damage_dice": 1,
+    "damage_sides": 21,
+    "cooldown": 0.2,
+    "range": 5.46875,
+    "damage_type": "chaos"
+  }
+}

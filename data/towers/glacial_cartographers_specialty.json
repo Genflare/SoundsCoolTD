@@ -1,0 +1,19 @@
+{
+  "id": "glacial_cartographers_specialty",
+  "name": "Contour Scope",
+  "role": "Concentrated boss fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 46,
+  "range": 7.43,
+  "damage": 132.5,
+  "cooldown": 0.61,
+  "damage_type": "chaos",
+  "upgrade": {
+    "cost": 315,
+    "range": 8.63,
+    "damage": 1192.5,
+    "cooldown": 0.311
+  }
+}

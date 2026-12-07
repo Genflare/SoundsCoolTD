@@ -1,0 +1,20 @@
+{
+  "id": "ochre_jackals_air",
+  "name": "Sandflare",
+  "role": "Splash against clustered flyers",
+  "target": "air",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 52,
+  "range": 7.43,
+  "damage": 53.2,
+  "cooldown": 0.655,
+  "damage_type": "siege",
+  "splash": 1.27,
+  "upgrade": {
+    "cost": 284,
+    "range": 8.63,
+    "damage": 478.8,
+    "cooldown": 0.334
+  }
+}

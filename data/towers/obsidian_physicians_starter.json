@@ -1,0 +1,22 @@
+{
+  "id": "obsidian_physicians_starter",
+  "name": "Glass Lancet",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 11,
+  "range": 6.13,
+  "damage": 20.19,
+  "cooldown": 0.595,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 229,
+    "range": 6.93,
+    "damage": 274.55,
+    "cooldown": 0.22,
+    "shred": 10
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "amber_surveyors_specialty",
+  "name": "Amber Scope",
+  "role": "Concentrated boss fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 54,
+  "range": 7.01,
+  "damage": 105.0,
+  "cooldown": 0.68,
+  "damage_type": "chaos",
+  "upgrade": {
+    "cost": 351,
+    "range": 8.21,
+    "damage": 945.0,
+    "cooldown": 0.347
+  }
+}

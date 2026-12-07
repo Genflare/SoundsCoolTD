@@ -1,0 +1,28 @@
+{
+  "id": "spark_fan",
+  "name": "Spark Fan",
+  "role": "Anti-air bursts",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 50,
+  "damage": 66,
+  "damage_base": 55,
+  "damage_dice": 1,
+  "damage_sides": 21,
+  "cooldown": 0.7,
+  "range": 7.03125,
+  "damage_type": "pierce",
+  "splash": 0.469,
+  "upgrade": {
+    "cost": 400,
+    "damage": 446,
+    "damage_base": 400,
+    "damage_dice": 1,
+    "damage_sides": 91,
+    "cooldown": 0.18,
+    "range": 9.375,
+    "damage_type": "chaos",
+    "splash": 0.63315
+  }
+}

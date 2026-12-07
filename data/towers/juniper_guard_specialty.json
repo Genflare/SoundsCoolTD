@@ -1,0 +1,22 @@
+{
+  "id": "juniper_guard_specialty",
+  "name": "Juniper Arbalest",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 54,
+  "range": 6.15,
+  "damage": 94,
+  "cooldown": 0.595,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 369,
+    "range": 6.91,
+    "damage": 253.71,
+    "cooldown": 0.303,
+    "shred": 13
+  }
+}

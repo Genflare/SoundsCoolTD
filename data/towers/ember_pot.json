@@ -1,0 +1,28 @@
+{
+  "id": "ember_pot",
+  "name": "Ember Pot",
+  "role": "Short-range splash",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 10,
+  "damage": 25,
+  "damage_base": 23,
+  "damage_dice": 1,
+  "damage_sides": 3,
+  "cooldown": 0.6,
+  "range": 4.6875,
+  "damage_type": "siege",
+  "splash": 0.625,
+  "upgrade": {
+    "cost": 120,
+    "damage": 261,
+    "damage_base": 230,
+    "damage_dice": 1,
+    "damage_sides": 61,
+    "cooldown": 0.6,
+    "range": 4.296875,
+    "damage_type": "siege",
+    "splash": 0.84375
+  }
+}

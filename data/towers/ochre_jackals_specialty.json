@@ -1,0 +1,19 @@
+{
+  "id": "ochre_jackals_specialty",
+  "name": "Sundown Breach",
+  "role": "Concentrated boss fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 42,
+  "range": 7.22,
+  "damage": 146.25,
+  "cooldown": 0.61,
+  "damage_type": "chaos",
+  "upgrade": {
+    "cost": 315,
+    "range": 8.42,
+    "damage": 1316.25,
+    "cooldown": 0.311
+  }
+}

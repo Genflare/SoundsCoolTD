@@ -1,0 +1,19 @@
+{
+  "id": "whitewater_order_air",
+  "name": "Mist Hook",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "range": 9,
+  "damage": 285,
+  "cooldown": 0.78,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 266,
+    "range": 9.6,
+    "damage": 744.12,
+    "cooldown": 0.398
+  }
+}

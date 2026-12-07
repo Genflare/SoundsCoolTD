@@ -1,0 +1,22 @@
+{
+  "id": "ochre_jackals_starter",
+  "name": "Clay Grenadier",
+  "role": "Burns targets over time",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 10,
+  "range": 5.01,
+  "damage": 16.08,
+  "cooldown": 0.58,
+  "damage_type": "magic",
+  "burn_damage": 10,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 211,
+    "range": 5.81,
+    "damage": 273.36,
+    "cooldown": 0.215,
+    "burn_damage": 90
+  }
+}

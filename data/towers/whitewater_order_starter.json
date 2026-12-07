@@ -1,0 +1,22 @@
+{
+  "id": "whitewater_order_starter",
+  "name": "Foam Pylon",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 9,
+  "range": 6.22,
+  "damage": 18.95,
+  "cooldown": 0.615,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 193,
+    "range": 7.02,
+    "damage": 322.15,
+    "cooldown": 0.228,
+    "slow": 0.39
+  }
+}

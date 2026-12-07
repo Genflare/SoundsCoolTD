@@ -1,0 +1,19 @@
+{
+  "id": "aster_observatory_starter",
+  "name": "Meridian Nail",
+  "role": "Long-reach marksman",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 9,
+  "range": 6.21,
+  "damage": 19.89,
+  "cooldown": 0.505,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 193,
+    "range": 7.01,
+    "damage": 338.13,
+    "cooldown": 0.187
+  }
+}

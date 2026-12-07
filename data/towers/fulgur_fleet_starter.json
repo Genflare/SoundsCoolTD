@@ -1,0 +1,23 @@
+{
+  "id": "fulgur_fleet_starter",
+  "name": "Deck Coil",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 10,
+  "range": 4.3,
+  "damage": 22.26,
+  "cooldown": 0.64,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 211,
+    "range": 5.1,
+    "damage": 378.42,
+    "cooldown": 0.237,
+    "chain": 1
+  }
+}

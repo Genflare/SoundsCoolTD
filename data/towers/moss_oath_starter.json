@@ -1,0 +1,22 @@
+{
+  "id": "moss_oath_starter",
+  "name": "Moss Idol",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 12,
+  "range": 6.13,
+  "damage": 18.95,
+  "cooldown": 0.63,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 247,
+    "range": 6.93,
+    "damage": 322.15,
+    "cooldown": 0.233,
+    "shred": 10
+  }
+}

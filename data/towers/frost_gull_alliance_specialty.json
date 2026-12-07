@@ -1,0 +1,22 @@
+{
+  "id": "frost_gull_alliance_specialty",
+  "name": "Breakwater Gun",
+  "role": "Heavy shots and armor control",
+  "target": "ground",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 46,
+  "range": 8.55,
+  "damage": 194.0,
+  "cooldown": 0.83,
+  "damage_type": "siege",
+  "shred": 5,
+  "shred_time": 2.1,
+  "upgrade": {
+    "cost": 315,
+    "range": 8.83,
+    "damage": 1058.22,
+    "cooldown": 0.423,
+    "shred": 14
+  }
+}

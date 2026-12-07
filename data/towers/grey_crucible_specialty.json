@@ -1,0 +1,22 @@
+{
+  "id": "grey_crucible_specialty",
+  "name": "Ash Furnace",
+  "role": "Heavy shots and armor control",
+  "target": "ground",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 50,
+  "range": 7.0,
+  "damage": 192,
+  "cooldown": 0.97,
+  "damage_type": "siege",
+  "shred": 5,
+  "shred_time": 2.1,
+  "upgrade": {
+    "cost": 387,
+    "range": 8.2,
+    "damage": 884.52,
+    "cooldown": 0.495,
+    "shred": 14
+  }
+}

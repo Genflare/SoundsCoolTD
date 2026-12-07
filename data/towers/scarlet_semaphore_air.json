@@ -1,0 +1,19 @@
+{
+  "id": "scarlet_semaphore_air",
+  "name": "Beacon Repeater",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "range": 8.4,
+  "damage": 86.97,
+  "cooldown": 0.71,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 230,
+    "range": 9.6,
+    "damage": 782.73,
+    "cooldown": 0.362
+  }
+}

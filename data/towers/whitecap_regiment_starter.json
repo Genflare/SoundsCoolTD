@@ -1,0 +1,19 @@
+{
+  "id": "whitecap_regiment_starter",
+  "name": "Whitecap Gun",
+  "role": "Long-reach marksman",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 9,
+  "range": 6.42,
+  "damage": 19.89,
+  "cooldown": 0.505,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 193,
+    "range": 7.22,
+    "damage": 338.13,
+    "cooldown": 0.187
+  }
+}

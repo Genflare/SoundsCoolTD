@@ -1,0 +1,22 @@
+{
+  "id": "glacial_cartographers_starter",
+  "name": "Contour Stake",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 10,
+  "range": 6.22,
+  "damage": 15.21,
+  "cooldown": 0.65,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 211,
+    "range": 7.02,
+    "damage": 258.57,
+    "cooldown": 0.24,
+    "slow": 0.39
+  }
+}

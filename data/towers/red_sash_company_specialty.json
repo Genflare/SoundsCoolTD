@@ -1,0 +1,23 @@
+{
+  "id": "red_sash_company_specialty",
+  "name": "Redoubt Cannon",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 54,
+  "range": 5.3,
+  "damage": 94,
+  "cooldown": 0.605,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 333,
+    "range": 5.71,
+    "damage": 330.57,
+    "cooldown": 0.309,
+    "chain": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "basalt_foundry_specialty",
+  "name": "Basalt Ram",
+  "role": "Heavy shots and armor control",
+  "target": "ground",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 54,
+  "range": 7.53,
+  "damage": 182.21,
+  "cooldown": 0.83,
+  "damage_type": "siege",
+  "shred": 5,
+  "shred_time": 2.1,
+  "upgrade": {
+    "cost": 315,
+    "range": 8.41,
+    "damage": 942.48,
+    "cooldown": 0.423,
+    "shred": 14
+  }
+}

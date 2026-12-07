@@ -1,0 +1,251 @@
+{
+  "amber_surveyors_starter": {
+    "damage": 18.02
+  },
+  "ashwing_caravan_specialty": {
+    "range": 4.71,
+    "damage": 36.92
+  },
+  "basalt_foundry_air": {
+    "range": 6.62,
+    "damage": 42.4
+  },
+  "basalt_foundry_specialty": {
+    "range": 7.21,
+    "damage": 104.72
+  },
+  "blue_current_air": {
+    "damage": 50.12
+  },
+  "blue_current_specialty": {
+    "range": 5.13,
+    "damage": 45.99
+  },
+  "brass_aviary_specialty": {
+    "range": 4.71,
+    "damage": 43.72
+  },
+  "cloudsmiths_specialty": {
+    "range": 6.02,
+    "damage": 50.12
+  },
+  "copper_quarries_specialty": {
+    "damage": 32.82
+  },
+  "duskmill_scouts_specialty": {
+    "damage": 56.28
+  },
+  "duskmill_scouts_starter": {
+    "damage": 12.6
+  },
+  "ember_pot": {
+    "damage": 19,
+    "damage_base": 17
+  },
+  "flintwatch_air": {
+    "range": 8.4,
+    "damage": 69.81,
+    "cooldown": 0.815
+  },
+  "flintwatch_specialty": {
+    "damage": 130.46
+  },
+  "frost_gull_alliance_air": {
+    "range": 6.2,
+    "damage": 46.8
+  },
+  "frost_gull_alliance_specialty": {
+    "range": 7.63,
+    "damage": 117.58
+  },
+  "frost_gull_alliance_starter": {
+    "damage": 14.28
+  },
+  "fulgur_fleet_air": {
+    "range": 6.62,
+    "damage": 40.2
+  },
+  "fulgur_fleet_specialty": {
+    "range": 7.21,
+    "damage": 98.28
+  },
+  "gloam_engineers_specialty": {
+    "range": 5.5,
+    "damage": 32.82
+  },
+  "grey_crucible_air": {
+    "damage": 56.28
+  },
+  "grey_crucible_specialty": {
+    "damage": 98.28
+  },
+  "halo_salvagers_specialty": {
+    "range": 5.5,
+    "damage": 23.56
+  },
+  "indigo_ferrymen_specialty": {
+    "range": 5.8,
+    "damage": 28.19
+  },
+  "juniper_guard_specialty": {
+    "range": 5.71,
+    "damage": 28.19
+  },
+  "juniper_guard_starter": {
+    "damage": 14.28
+  },
+  "kiln_cannon": {
+    "damage": 46,
+    "damage_base": 40,
+    "range": 3.125
+  },
+  "kilnrail_company_air": {
+    "damage": 91.26
+  },
+  "kitewrights_air": {
+    "damage": 35.8
+  },
+  "lantern_coast_specialty": {
+    "damage": 62.44
+  },
+  "longbow_stand": {
+    "damage": 135.5,
+    "damage_base": 100
+  },
+  "moonwater_company_specialty": {
+    "range": 4.72,
+    "damage": 34.82
+  },
+  "moonwater_company_starter": {
+    "range": 6.01,
+    "damage": 14.28
+  },
+  "moss_oath_air": {
+    "damage": 42.4
+  },
+  "moss_oath_specialty": {
+    "range": 6.6,
+    "damage": 72.36
+  },
+  "northwind_pilots_air": {
+    "damage": 60.8
+  },
+  "northwind_pilots_specialty": {
+    "range": 4.93,
+    "damage": 40.54
+  },
+  "northwind_pilots_starter": {
+    "damage": 17.08
+  },
+  "obsidian_physicians_specialty": {
+    "range": 5.0,
+    "damage": 27.6
+  },
+  "obsidian_physicians_starter": {
+    "damage": 16.15
+  },
+  "pale_fen_coven_specialty": {
+    "range": 6.01,
+    "damage": 26.65
+  },
+  "pale_fen_coven_starter": {
+    "range": 4.8,
+    "damage": 18.72
+  },
+  "pearl_couriers_air": {
+    "damage": 38.0
+  },
+  "pearl_couriers_specialty": {
+    "range": 5.8,
+    "damage": 32.82
+  },
+  "pearl_couriers_starter": {
+    "damage": 15.07
+  },
+  "prism_mortar": {
+    "damage": 61,
+    "damage_base": 60,
+    "range": 4.296875
+  },
+  "quartz_choir_starter": {
+    "damage": 18.8
+  },
+  "quiet_briar_specialty": {
+    "range": 5.81,
+    "damage": 65.52
+  },
+  "quiet_briar_starter": {
+    "damage": 17.08
+  },
+  "red_sash_company_specialty": {
+    "range": 4.51,
+    "damage": 36.73
+  },
+  "red_sash_company_starter": {
+    "damage": 15.21
+  },
+  "relay_rod": {
+    "damage": 78,
+    "damage_base": 70
+  },
+  "rime_spire": {
+    "damage": 61,
+    "damage_base": 55,
+    "range": 5.078125
+  },
+  "rust_orchard_specialty": {
+    "range": 5.5,
+    "damage": 29.73
+  },
+  "rust_orchard_starter": {
+    "range": 5.43,
+    "damage": 14.32
+  },
+  "saltstone_legion_air": {
+    "damage": 71.36
+  },
+  "saltstone_legion_specialty": {
+    "range": 6.22,
+    "damage": 26.65
+  },
+  "scarlet_semaphore_specialty": {
+    "range": 5.63,
+    "damage": 23.51
+  },
+  "sky_pylon": {
+    "damage": 76,
+    "damage_base": 75,
+    "cooldown": 0.5,
+    "range": 5.6640625
+  },
+  "snowwell_circle_air": {
+    "damage": 64.32
+  },
+  "snowwell_circle_specialty": {
+    "range": 5.13,
+    "damage": 34.65
+  },
+  "sunken_bells_specialty": {
+    "range": 4.51,
+    "damage": 38.63
+  },
+  "tin_lantern_guild_specialty": {
+    "range": 4.72,
+    "damage": 36.73
+  },
+  "tin_lantern_guild_starter": {
+    "damage": 13.43
+  },
+  "vesper_ring_specialty": {
+    "range": 6.22,
+    "damage": 23.56
+  },
+  "whitewater_order_air": {
+    "range": 8.4,
+    "damage": 82.68
+  },
+  "whitewater_order_specialty": {
+    "range": 7.63,
+    "damage": 104.72
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "fulgur_fleet_specialty",
+  "name": "Fleet Gun",
+  "role": "Heavy shots and armor control",
+  "target": "ground",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 54,
+  "range": 8.15,
+  "damage": 203.0,
+  "cooldown": 0.83,
+  "damage_type": "siege",
+  "shred": 5,
+  "shred_time": 2.1,
+  "upgrade": {
+    "cost": 315,
+    "range": 8.41,
+    "damage": 884.52,
+    "cooldown": 0.423,
+    "shred": 14
+  }
+}

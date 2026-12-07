@@ -1,0 +1,20 @@
+{
+  "id": "saltstone_legion_starter",
+  "name": "Brine Lobber",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 11,
+  "range": 4.71,
+  "damage": 29.25,
+  "cooldown": 0.725,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 229,
+    "range": 5.51,
+    "damage": 497.25,
+    "cooldown": 0.268
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hollowreed_wardens_specialty",
+  "name": "Thicket Stockade",
+  "role": "Fires at several targets",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 42,
+  "range": 7.02,
+  "damage": 72.36,
+  "cooldown": 0.725,
+  "damage_type": "pierce",
+  "extra_targets": 2,
+  "upgrade": {
+    "cost": 369,
+    "range": 8.22,
+    "damage": 651.24,
+    "cooldown": 0.37
+  }
+}

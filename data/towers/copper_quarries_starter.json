@@ -1,0 +1,20 @@
+{
+  "id": "copper_quarries_starter",
+  "name": "Copper Lobber",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 8,
+  "range": 4.92,
+  "damage": 25.12,
+  "cooldown": 0.62,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 175,
+    "range": 5.72,
+    "damage": 427.04,
+    "cooldown": 0.229
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "scarlet_semaphore_starter",
+  "name": "Pulse Flag",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 12,
+  "range": 4.72,
+  "damage": 24.57,
+  "cooldown": 0.71,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 247,
+    "range": 5.52,
+    "damage": 417.69,
+    "cooldown": 0.263,
+    "chain": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "brass_aviary_starter",
+  "name": "Brass Whistle",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 9,
+  "range": 5.0,
+  "damage": 13.43,
+  "cooldown": 0.365,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 193,
+    "range": 5.8,
+    "damage": 228.31,
+    "cooldown": 0.135
+  }
+}

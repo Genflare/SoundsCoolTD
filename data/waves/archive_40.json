@@ -1,0 +1,961 @@
+[
+  {
+    "id": "wave_1",
+    "number": 1,
+    "name": "First tracks",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 33,
+        "speed": 2.1484375,
+        "bounty": 1,
+        "armor": "small",
+        "armor_points": 0,
+        "regen": 0
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {}
+  },
+  {
+    "id": "wave_2",
+    "number": 2,
+    "name": "Whiteout",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 66,
+        "speed": 2.34375,
+        "bounty": 1,
+        "armor": "medium",
+        "armor_points": 3,
+        "regen": 0
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.7
+  },
+  {
+    "id": "wave_3",
+    "number": 3,
+    "name": "Icebound",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 185,
+        "speed": 0.9375,
+        "bounty": 2,
+        "armor": "medium",
+        "armor_points": 7,
+        "regen": 5
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.34
+  },
+  {
+    "id": "wave_4",
+    "number": 4,
+    "name": "Iron march",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 159,
+        "speed": 2.1875,
+        "bounty": 1,
+        "armor": "large",
+        "armor_points": 5,
+        "regen": 4
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.6
+  },
+  {
+    "id": "wave_5",
+    "number": 5,
+    "name": "Wings in the snow",
+    "main": [
+      {
+        "enemy": "flyer",
+        "count": 15,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 132,
+        "speed": 2.34375,
+        "bounty": 2,
+        "armor": "none",
+        "armor_points": 10,
+        "regen": 0
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.57
+  },
+  {
+    "id": "wave_6",
+    "number": 6,
+    "name": "Broken ranks",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 264,
+        "speed": 2.109375,
+        "bounty": 2,
+        "armor": "small",
+        "armor_points": 8,
+        "regen": 7
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.43
+  },
+  {
+    "id": "wave_7",
+    "number": 7,
+    "name": "Reef walkers",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 264,
+        "speed": 0.78125,
+        "bounty": 2,
+        "armor": "fort",
+        "armor_points": 20,
+        "regen": 0
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.45
+  },
+  {
+    "id": "wave_8",
+    "number": 8,
+    "name": "Frostline",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 396,
+        "speed": 2.34375,
+        "bounty": 2,
+        "armor": "none",
+        "armor_points": 11,
+        "regen": 9
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.39
+  },
+  {
+    "id": "wave_9",
+    "number": 9,
+    "name": "Crosswinds",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 600,
+        "speed": 2.34375,
+        "bounty": 2,
+        "armor": "large",
+        "armor_points": 12,
+        "regen": 12
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.28
+  },
+  {
+    "id": "wave_10",
+    "number": 10,
+    "name": "The long climb",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 924,
+        "speed": 0.625,
+        "bounty": 2,
+        "armor": "fort",
+        "armor_points": 24,
+        "regen": 8
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.18
+  },
+  {
+    "id": "wave_11",
+    "number": 11,
+    "name": "Black drift",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 840,
+        "speed": 2.1875,
+        "bounty": 2,
+        "armor": "none",
+        "armor_points": 10,
+        "regen": 12
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.33
+  },
+  {
+    "id": "wave_12",
+    "number": 12,
+    "name": "Night runners",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 1188,
+        "speed": 2.734375,
+        "bounty": 2,
+        "armor": "medium",
+        "armor_points": 8,
+        "regen": 12
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.2
+  },
+  {
+    "id": "wave_13",
+    "number": 13,
+    "name": "Anvil march",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 4400,
+        "speed": 1.09375,
+        "bounty": 2,
+        "armor": "small",
+        "armor_points": 0,
+        "regen": 30
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.2
+  },
+  {
+    "id": "wave_14",
+    "number": 14,
+    "name": "Over the ridge",
+    "main": [
+      {
+        "enemy": "flyer",
+        "count": 15,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 1200,
+        "speed": 2.34375,
+        "bounty": 3,
+        "armor": "none",
+        "armor_points": 15,
+        "regen": 0
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.21
+  },
+  {
+    "id": "wave_15",
+    "number": 15,
+    "name": "Shale storm",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 1920,
+        "speed": 1.796875,
+        "bounty": 3,
+        "armor": "large",
+        "armor_points": 15,
+        "regen": 25
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.23
+  },
+  {
+    "id": "wave_16",
+    "number": 16,
+    "name": "Deep winter",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 2160,
+        "speed": 2.34375,
+        "bounty": 3,
+        "armor": "large",
+        "armor_points": 10,
+        "regen": 0
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.24
+  },
+  {
+    "id": "wave_17",
+    "number": 17,
+    "name": "Siege line",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 3000,
+        "speed": 0.9375,
+        "bounty": 4,
+        "armor": "normal",
+        "armor_points": 30,
+        "regen": 32
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.19
+  },
+  {
+    "id": "wave_18",
+    "number": 18,
+    "name": "Crag beasts",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 20000,
+        "speed": 1.015625,
+        "bounty": 3,
+        "armor": "small",
+        "armor_points": 0,
+        "regen": 50
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.107
+  },
+  {
+    "id": "wave_19",
+    "number": 19,
+    "name": "Shattered trail",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 3000,
+        "speed": 3.125,
+        "bounty": 3,
+        "armor": "medium",
+        "armor_points": 22,
+        "regen": 35
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.125
+  },
+  {
+    "id": "wave_20",
+    "number": 20,
+    "name": "Frozen vanguard",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 3600,
+        "speed": 3.125,
+        "bounty": 4,
+        "armor": "large",
+        "armor_points": 20,
+        "regen": 70
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.151
+  },
+  {
+    "id": "wave_21",
+    "number": 21,
+    "name": "Low visibility",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 7800,
+        "speed": 1.25,
+        "bounty": 4,
+        "armor": "medium",
+        "armor_points": 28,
+        "regen": 65
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.091
+  },
+  {
+    "id": "wave_22",
+    "number": 22,
+    "name": "Cinder line",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 5400,
+        "speed": 2.34375,
+        "bounty": 4,
+        "armor": "medium",
+        "armor_points": 25,
+        "regen": 100
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.106
+  },
+  {
+    "id": "wave_23",
+    "number": 23,
+    "name": "Cold front",
+    "main": [
+      {
+        "enemy": "flyer",
+        "count": 15,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 2760,
+        "speed": 2.34375,
+        "bounty": 0,
+        "armor": "none",
+        "armor_points": 30,
+        "regen": 40
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.113
+  },
+  {
+    "id": "wave_24",
+    "number": 24,
+    "name": "Rime patrol",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 7800,
+        "speed": 1.171875,
+        "bounty": 4,
+        "armor": "fort",
+        "armor_points": 35,
+        "regen": 110
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.087
+  },
+  {
+    "id": "wave_25",
+    "number": 25,
+    "name": "The high traverse",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 7200,
+        "speed": 2.34375,
+        "bounty": 4,
+        "armor": "none",
+        "armor_points": 35,
+        "regen": 120
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.105
+  },
+  {
+    "id": "wave_26",
+    "number": 26,
+    "name": "Blackstone guard",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 37500,
+        "speed": 1.09375,
+        "bounty": 4,
+        "armor": "medium",
+        "armor_points": 0,
+        "regen": 120
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.086
+  },
+  {
+    "id": "wave_27",
+    "number": 27,
+    "name": "Last light",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 8400,
+        "speed": 2.34375,
+        "bounty": 0,
+        "armor": "large",
+        "armor_points": 50,
+        "regen": 100
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.071
+  },
+  {
+    "id": "wave_28",
+    "number": 28,
+    "name": "Skies of iron",
+    "main": [
+      {
+        "enemy": "flyer",
+        "count": 15,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 4200,
+        "speed": 2.34375,
+        "bounty": 5,
+        "armor": "none",
+        "armor_points": 38,
+        "regen": 60
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.086
+  },
+  {
+    "id": "wave_29",
+    "number": 29,
+    "name": "Winter’s teeth",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 9600,
+        "speed": 2.34375,
+        "bounty": 0,
+        "armor": "fort",
+        "armor_points": 55,
+        "regen": 175
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.051
+  },
+  {
+    "id": "wave_30",
+    "number": 30,
+    "name": "The first colossus",
+    "main": [
+      {
+        "enemy": "boss",
+        "count": 1,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 220000,
+        "speed": 2.34375,
+        "bounty": 0,
+        "armor": "divine",
+        "armor_points": 0,
+        "regen": 50
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.027
+  },
+  {
+    "id": "wave_31",
+    "number": 31,
+    "name": "The high crossing",
+    "main": [
+      {
+        "enemy": "flyer",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 9600,
+        "speed": 2.34375,
+        "bounty": 5,
+        "armor": "fort",
+        "armor_points": 58,
+        "regen": 175
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.0175
+  },
+  {
+    "id": "wave_32",
+    "number": 32,
+    "name": "Iron company",
+    "main": [
+      {
+        "enemy": "scout",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 13400,
+        "speed": 2.34375,
+        "bounty": 5,
+        "armor": "large",
+        "armor_points": 61,
+        "regen": 175
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.048
+  },
+  {
+    "id": "wave_33",
+    "number": 33,
+    "name": "Shifting ranks",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 15600,
+        "speed": 2.57812,
+        "bounty": 6,
+        "armor": "medium",
+        "armor_points": 64,
+        "regen": 175
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.038
+  },
+  {
+    "id": "wave_34",
+    "number": 34,
+    "name": "The hollow guard",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 17800,
+        "speed": 2.03125,
+        "bounty": 6,
+        "armor": "fort",
+        "armor_points": 67,
+        "regen": 175
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.035
+  },
+  {
+    "id": "wave_35",
+    "number": 35,
+    "name": "The quickening",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 20000,
+        "speed": 2.57812,
+        "bounty": 6,
+        "armor": "medium",
+        "armor_points": 70,
+        "regen": 1500
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.029
+  },
+  {
+    "id": "wave_36",
+    "number": 36,
+    "name": "Furnace wind",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 22200,
+        "speed": 2.34375,
+        "bounty": 6,
+        "armor": "medium",
+        "armor_points": 73,
+        "regen": 250
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.032
+  },
+  {
+    "id": "wave_37",
+    "number": 37,
+    "name": "Wings at dusk",
+    "main": [
+      {
+        "enemy": "flyer",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 24400,
+        "speed": 2.34375,
+        "bounty": 6,
+        "armor": "medium",
+        "armor_points": 76,
+        "regen": 300
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.0135
+  },
+  {
+    "id": "wave_38",
+    "number": 38,
+    "name": "The stone host",
+    "main": [
+      {
+        "enemy": "heavy",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 26600,
+        "speed": 2.26562,
+        "bounty": 7,
+        "armor": "large",
+        "armor_points": 79,
+        "regen": 250
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.033
+  },
+  {
+    "id": "wave_39",
+    "number": 39,
+    "name": "The final guard",
+    "main": [
+      {
+        "enemy": "runner",
+        "count": 20,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 28800,
+        "speed": 2.8125,
+        "bounty": 7,
+        "armor": "medium",
+        "armor_points": 82,
+        "regen": 1000
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.02
+  },
+  {
+    "id": "wave_40",
+    "number": 40,
+    "name": "The summit colossus",
+    "main": [
+      {
+        "enemy": "boss",
+        "count": 1,
+        "gap": 0.35,
+        "hp_scale": 1,
+        "speed_scale": 1,
+        "hp": 590000,
+        "speed": 2.34375,
+        "bounty": 0,
+        "armor": "divine",
+        "armor_points": 85,
+        "regen": 1000
+      }
+    ],
+    "native_delay": 0.95,
+    "native_stagger": 0.42,
+    "player_overrides": {},
+    "endurance_scale": 0.0049
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "paperbolt_runners_specialty",
+  "name": "Paper Scatter",
+  "role": "Fires at several targets",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 54,
+  "range": 6.81,
+  "damage": 81.25,
+  "cooldown": 0.655,
+  "damage_type": "pierce",
+  "extra_targets": 2,
+  "upgrade": {
+    "cost": 333,
+    "range": 8.01,
+    "damage": 731.25,
+    "cooldown": 0.334
+  }
+}

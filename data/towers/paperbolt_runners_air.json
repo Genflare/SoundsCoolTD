@@ -1,0 +1,19 @@
+{
+  "id": "paperbolt_runners_air",
+  "name": "Courier Whistle",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 48,
+  "range": 6.62,
+  "damage": 46.8,
+  "cooldown": 0.43,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 302,
+    "range": 7.82,
+    "damage": 421.2,
+    "cooldown": 0.219
+  }
+}

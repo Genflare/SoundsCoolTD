@@ -1,0 +1,22 @@
+{
+  "id": "pearl_couriers_specialty",
+  "name": "Sleet Harp",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.75,
+  "damage": 122,
+  "cooldown": 0.615,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 333,
+    "range": 7.0,
+    "damage": 295.38,
+    "cooldown": 0.314,
+    "slow": 0.39
+  }
+}

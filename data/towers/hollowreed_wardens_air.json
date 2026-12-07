@@ -1,0 +1,19 @@
+{
+  "id": "hollowreed_wardens_air",
+  "name": "Marsh Kite",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 52,
+  "range": 9.03,
+  "damage": 82.68,
+  "cooldown": 0.745,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 248,
+    "range": 10.23,
+    "damage": 744.12,
+    "cooldown": 0.38
+  }
+}

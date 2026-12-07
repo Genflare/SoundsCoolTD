@@ -1,0 +1,19 @@
+{
+  "id": "copper_quarries_air",
+  "name": "Dust Spire",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "range": 8.4,
+  "damage": 74.1,
+  "cooldown": 0.745,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 248,
+    "range": 9.6,
+    "damage": 666.9,
+    "cooldown": 0.38
+  }
+}

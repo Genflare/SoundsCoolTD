@@ -1,0 +1,23 @@
+{
+  "id": "cloudsmiths_starter",
+  "name": "Spark Rivet",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 11,
+  "range": 4.51,
+  "damage": 23.41,
+  "cooldown": 0.675,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 229,
+    "range": 5.31,
+    "damage": 397.97,
+    "cooldown": 0.25,
+    "chain": 1
+  }
+}

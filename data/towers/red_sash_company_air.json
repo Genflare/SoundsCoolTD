@@ -1,0 +1,19 @@
+{
+  "id": "red_sash_company_air",
+  "name": "Banner Spire",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 48,
+  "range": 6.62,
+  "damage": 33.6,
+  "cooldown": 0.43,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 302,
+    "range": 7.82,
+    "damage": 302.4,
+    "cooldown": 0.219
+  }
+}

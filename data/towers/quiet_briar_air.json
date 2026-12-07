@@ -1,0 +1,20 @@
+{
+  "id": "quiet_briar_air",
+  "name": "Spore Kite",
+  "role": "Splash against clustered flyers",
+  "target": "air",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 48,
+  "range": 7.22,
+  "damage": 53.2,
+  "cooldown": 0.55,
+  "damage_type": "siege",
+  "splash": 1.27,
+  "upgrade": {
+    "cost": 230,
+    "range": 8.42,
+    "damage": 478.8,
+    "cooldown": 0.281
+  }
+}

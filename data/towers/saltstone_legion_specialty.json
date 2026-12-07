@@ -1,0 +1,22 @@
+{
+  "id": "saltstone_legion_specialty",
+  "name": "Salter Lens",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 42,
+  "range": 6.74,
+  "damage": 77,
+  "cooldown": 0.615,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 333,
+    "range": 7.42,
+    "damage": 239.85,
+    "cooldown": 0.314,
+    "slow": 0.39
+  }
+}

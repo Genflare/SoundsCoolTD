@@ -1,0 +1,23 @@
+{
+  "id": "gloam_engineers_starter",
+  "name": "Voltage Peg",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 9,
+  "range": 4.93,
+  "damage": 21.1,
+  "cooldown": 0.605,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 193,
+    "range": 5.73,
+    "damage": 358.7,
+    "cooldown": 0.224,
+    "chain": 1
+  }
+}

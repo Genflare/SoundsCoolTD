@@ -1,0 +1,22 @@
+{
+  "id": "quartz_choir_air",
+  "name": "Chorus Spire",
+  "role": "Slows flyers within range",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 52,
+  "range": 7.83,
+  "damage": 53.76,
+  "cooldown": 0.64,
+  "damage_type": "magic",
+  "slow": 0.32,
+  "slow_time": 1.9,
+  "upgrade": {
+    "cost": 230,
+    "range": 9.03,
+    "damage": 483.84,
+    "cooldown": 0.326,
+    "slow": 0.41
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "snowwell_circle_specialty",
+  "name": "Snowglass Basin",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 46,
+  "range": 5.62,
+  "damage": 64.8,
+  "cooldown": 0.655,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 333,
+    "range": 6.33,
+    "damage": 311.85,
+    "cooldown": 0.334
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "grey_crucible_starter",
+  "name": "Cinder Jar",
+  "role": "Burns targets over time",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 9,
+  "range": 5.43,
+  "damage": 16.96,
+  "cooldown": 0.545,
+  "damage_type": "magic",
+  "burn_damage": 10,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 193,
+    "range": 6.23,
+    "damage": 288.32,
+    "cooldown": 0.202,
+    "burn_damage": 90
+  }
+}

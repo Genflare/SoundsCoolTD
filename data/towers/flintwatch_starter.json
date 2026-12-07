@@ -1,0 +1,19 @@
+{
+  "id": "flintwatch_starter",
+  "name": "Flint Rifle",
+  "role": "Long-reach marksman",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 10,
+  "range": 6.42,
+  "damage": 16.15,
+  "cooldown": 0.54,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 211,
+    "range": 7.22,
+    "damage": 274.55,
+    "cooldown": 0.2
+  }
+}

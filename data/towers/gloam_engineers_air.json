@@ -1,0 +1,19 @@
+{
+  "id": "gloam_engineers_air",
+  "name": "Roof Antenna",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 44,
+  "range": 8.61,
+  "damage": 74.1,
+  "cooldown": 0.78,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 266,
+    "range": 9.81,
+    "damage": 666.9,
+    "cooldown": 0.398
+  }
+}

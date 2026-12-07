@@ -1,0 +1,20 @@
+{
+  "id": "indigo_ferrymen_air",
+  "name": "Crossing Lamp",
+  "role": "Splash against clustered flyers",
+  "target": "air",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 44,
+  "range": 7.01,
+  "damage": 65.52,
+  "cooldown": 0.585,
+  "damage_type": "siege",
+  "splash": 1.27,
+  "upgrade": {
+    "cost": 248,
+    "range": 8.21,
+    "damage": 589.68,
+    "cooldown": 0.298
+  }
+}

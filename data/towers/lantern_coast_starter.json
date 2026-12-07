@@ -1,0 +1,20 @@
+{
+  "id": "lantern_coast_starter",
+  "name": "Cove Mortar",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 12,
+  "range": 4.71,
+  "damage": 23.75,
+  "cooldown": 0.76,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 247,
+    "range": 5.51,
+    "damage": 403.75,
+    "cooldown": 0.281
+  }
+}

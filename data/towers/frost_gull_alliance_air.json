@@ -1,0 +1,19 @@
+{
+  "id": "frost_gull_alliance_air",
+  "name": "Gull Warden",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 40,
+  "range": 7.3,
+  "damage": 155.0,
+  "cooldown": 0.395,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 284,
+    "range": 7.4,
+    "damage": 421.2,
+    "cooldown": 0.201
+  }
+}

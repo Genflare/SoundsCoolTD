@@ -1,0 +1,28 @@
+{
+  "id": "shard_beacon",
+  "name": "Shard Beacon",
+  "role": "Frost slow",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 10,
+  "damage": 16,
+  "damage_base": 15,
+  "damage_dice": 1,
+  "damage_sides": 1,
+  "cooldown": 0.5,
+  "range": 4.6875,
+  "damage_type": "chaos",
+  "slow": 0.3,
+  "slow_time": 1.5,
+  "upgrade": {
+    "cost": 350,
+    "damage": 301,
+    "damage_base": 300,
+    "damage_dice": 1,
+    "damage_sides": 1,
+    "cooldown": 0.2,
+    "range": 5.859375,
+    "damage_type": "chaos"
+  }
+}

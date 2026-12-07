@@ -1,0 +1,22 @@
+{
+  "id": "whitewater_order_specialty",
+  "name": "Sluice Ram",
+  "role": "Heavy shots and armor control",
+  "target": "ground",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 46,
+  "range": 7.99,
+  "damage": 176.98,
+  "cooldown": 0.97,
+  "damage_type": "siege",
+  "shred": 5,
+  "shred_time": 2.1,
+  "upgrade": {
+    "cost": 387,
+    "range": 8.83,
+    "damage": 942.48,
+    "cooldown": 0.495,
+    "shred": 14
+  }
+}

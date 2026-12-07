@@ -1,0 +1,20 @@
+{
+  "id": "basalt_foundry_starter",
+  "name": "Slag Pot",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 10,
+  "range": 4.5,
+  "damage": 27.88,
+  "cooldown": 0.69,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 211,
+    "range": 5.3,
+    "damage": 473.96,
+    "cooldown": 0.255
+  }
+}

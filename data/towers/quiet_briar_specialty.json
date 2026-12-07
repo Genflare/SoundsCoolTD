@@ -1,0 +1,23 @@
+{
+  "id": "quiet_briar_specialty",
+  "name": "Briar Mortar",
+  "role": "Splash and lingering fire",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 54,
+  "range": 6.12,
+  "damage": 92.38,
+  "cooldown": 0.84,
+  "damage_type": "spells",
+  "splash": 1.43,
+  "burn_damage": 18,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 351,
+    "range": 7.01,
+    "damage": 589.68,
+    "cooldown": 0.428,
+    "burn_damage": 216
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "blue_current_starter",
+  "name": "Current Pin",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 8,
+  "range": 4.72,
+  "damage": 19.95,
+  "cooldown": 0.57,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 175,
+    "range": 5.52,
+    "damage": 339.15,
+    "cooldown": 0.211,
+    "chain": 1
+  }
+}

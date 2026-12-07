@@ -1,0 +1,19 @@
+{
+  "id": "red_sash_company_starter",
+  "name": "Sash Sentry",
+  "role": "Long-reach marksman",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 11,
+  "range": 6.0,
+  "damage": 20.9,
+  "cooldown": 0.575,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 229,
+    "range": 6.8,
+    "damage": 258.57,
+    "cooldown": 0.213
+  }
+}

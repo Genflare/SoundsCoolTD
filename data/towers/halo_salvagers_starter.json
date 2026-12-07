@@ -1,0 +1,19 @@
+{
+  "id": "halo_salvagers_starter",
+  "name": "Scrap Repeater",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 12,
+  "range": 5.63,
+  "damage": 15.9,
+  "cooldown": 0.47,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 247,
+    "range": 6.43,
+    "damage": 270.3,
+    "cooldown": 0.174
+  }
+}

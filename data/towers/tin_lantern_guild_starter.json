@@ -1,0 +1,19 @@
+{
+  "id": "tin_lantern_guild_starter",
+  "name": "Lampbow",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 9,
+  "range": 5.21,
+  "damage": 16.5,
+  "cooldown": 0.365,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 193,
+    "range": 6.01,
+    "damage": 228.31,
+    "cooldown": 0.135
+  }
+}

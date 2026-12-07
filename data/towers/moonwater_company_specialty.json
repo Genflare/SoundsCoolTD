@@ -1,0 +1,23 @@
+{
+  "id": "moonwater_company_specialty",
+  "name": "Moonwater Prism",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 42,
+  "range": 5.34,
+  "damage": 82.18,
+  "cooldown": 0.71,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 387,
+    "range": 5.92,
+    "damage": 313.38,
+    "cooldown": 0.362,
+    "chain": 2
+  }
+}

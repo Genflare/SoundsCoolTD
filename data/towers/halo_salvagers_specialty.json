@@ -1,0 +1,22 @@
+{
+  "id": "halo_salvagers_specialty",
+  "name": "Halo Ram",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.6,
+  "damage": 101.0,
+  "cooldown": 0.56,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 351,
+    "range": 6.7,
+    "damage": 212.04,
+    "cooldown": 0.286,
+    "shred": 13
+  }
+}

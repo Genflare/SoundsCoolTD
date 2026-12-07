@@ -1,0 +1,20 @@
+{
+  "id": "rust_orchard_air",
+  "name": "Branchwork Fan",
+  "role": "Splash against clustered flyers",
+  "target": "air",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 44,
+  "range": 7.01,
+  "damage": 47.04,
+  "cooldown": 0.585,
+  "damage_type": "siege",
+  "splash": 1.27,
+  "upgrade": {
+    "cost": 248,
+    "range": 8.21,
+    "damage": 423.36,
+    "cooldown": 0.298
+  }
+}

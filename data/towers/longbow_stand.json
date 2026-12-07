@@ -1,0 +1,26 @@
+{
+  "id": "longbow_stand",
+  "name": "Longbow Stand",
+  "role": "Long-range heavy shot",
+  "target": "ground",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 80,
+  "damage": 235.5,
+  "damage_base": 200,
+  "damage_dice": 1,
+  "damage_sides": 70,
+  "cooldown": 1.1,
+  "range": 15.625,
+  "damage_type": "siege",
+  "upgrade": {
+    "cost": 500,
+    "damage": 1208,
+    "damage_base": 1000,
+    "damage_dice": 8,
+    "damage_sides": 51,
+    "cooldown": 0.18,
+    "range": 7.8125,
+    "damage_type": "chaos"
+  }
+}

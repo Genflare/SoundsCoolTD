@@ -1,0 +1,19 @@
+{
+  "id": "scarlet_semaphore_specialty",
+  "name": "Red Signal Cage",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 46,
+  "range": 6.3,
+  "damage": 72.0,
+  "cooldown": 0.4,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 351,
+    "range": 6.83,
+    "damage": 211.59,
+    "cooldown": 0.204
+  }
+}

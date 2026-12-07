@@ -1,0 +1,20 @@
+{
+  "id": "halo_salvagers_air",
+  "name": "Magnet Fan",
+  "role": "Splash against clustered flyers",
+  "target": "air",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 44,
+  "range": 7.01,
+  "damage": 56.28,
+  "cooldown": 0.55,
+  "damage_type": "siege",
+  "splash": 1.27,
+  "upgrade": {
+    "cost": 230,
+    "range": 8.21,
+    "damage": 506.52,
+    "cooldown": 0.281
+  }
+}

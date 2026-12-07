@@ -1,0 +1,22 @@
+{
+  "id": "pale_fen_coven_specialty",
+  "name": "Gloom Vat",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 54,
+  "range": 7.35,
+  "damage": 154,
+  "cooldown": 0.685,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 369,
+    "range": 7.21,
+    "damage": 239.85,
+    "cooldown": 0.349,
+    "slow": 0.39
+  }
+}

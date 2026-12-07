@@ -1,0 +1,19 @@
+{
+  "id": "hollowreed_wardens_starter",
+  "name": "Reed Darter",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 8,
+  "range": 5.21,
+  "damage": 16.73,
+  "cooldown": 0.33,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 175,
+    "range": 6.01,
+    "damage": 284.41,
+    "cooldown": 0.122
+  }
+}

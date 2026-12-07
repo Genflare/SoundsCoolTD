@@ -1,0 +1,19 @@
+{
+  "id": "quartz_choir_specialty",
+  "name": "Choir Lens",
+  "role": "Concentrated boss fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 42,
+  "range": 7.22,
+  "damage": 132.5,
+  "cooldown": 0.68,
+  "damage_type": "chaos",
+  "upgrade": {
+    "cost": 351,
+    "range": 8.42,
+    "damage": 1192.5,
+    "cooldown": 0.347
+  }
+}

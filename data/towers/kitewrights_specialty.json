@@ -1,0 +1,20 @@
+{
+  "id": "kitewrights_specialty",
+  "name": "Knotwork Loom",
+  "role": "Fires at several targets",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 42,
+  "range": 7.02,
+  "damage": 90.15,
+  "cooldown": 0.62,
+  "damage_type": "pierce",
+  "extra_targets": 2,
+  "upgrade": {
+    "cost": 315,
+    "range": 8.22,
+    "damage": 811.35,
+    "cooldown": 0.316
+  }
+}

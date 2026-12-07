@@ -1,0 +1,20 @@
+{
+  "id": "moss_oath_specialty",
+  "name": "Root Borer",
+  "role": "Fires at several targets",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.91,
+  "damage": 99.86,
+  "cooldown": 0.69,
+  "damage_type": "pierce",
+  "extra_targets": 2,
+  "upgrade": {
+    "cost": 351,
+    "range": 7.8,
+    "damage": 651.24,
+    "cooldown": 0.352
+  }
+}

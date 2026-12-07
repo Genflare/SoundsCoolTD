@@ -1,0 +1,22 @@
+{
+  "id": "gloam_engineers_specialty",
+  "name": "Grounding Cage",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.65,
+  "damage": 128.0,
+  "cooldown": 0.63,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 387,
+    "range": 6.7,
+    "damage": 295.38,
+    "cooldown": 0.321,
+    "shred": 13
+  }
+}

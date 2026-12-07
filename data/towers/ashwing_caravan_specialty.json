@@ -1,0 +1,20 @@
+{
+  "id": "ashwing_caravan_specialty",
+  "name": "Wheel Mortar",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 54,
+  "range": 5.88,
+  "damage": 117.0,
+  "cooldown": 0.725,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 369,
+    "range": 5.91,
+    "damage": 332.28,
+    "cooldown": 0.37
+  }
+}

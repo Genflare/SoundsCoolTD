@@ -1,0 +1,660 @@
+[
+  {
+    "id": "still_archive_specialty",
+    "form": "cradle",
+    "detail": "braces",
+    "colors": ["#3b3545", "#a7957c", "#c29462", "#ffe1a3"],
+    "proportions": [1.01, 0.84, 1.16],
+    "motion": {
+      "style": "windup",
+      "fire": [0.34, 0.25],
+      "idle": [3.4, 0.022],
+      "build": 0.3,
+      "upgrade": 0.51
+    }
+  },
+  {
+    "id": "still_archive_air",
+    "form": "beacon",
+    "detail": "runes",
+    "colors": ["#44445b", "#a8a2aa", "#a79aca", "#c5c2ff"],
+    "proportions": [0.74, 1.24, 0.83],
+    "motion": {
+      "style": "lift",
+      "fire": [0.28, 0.14],
+      "idle": [3.8, 0.055],
+      "build": 0.33,
+      "upgrade": 0.52
+    }
+  },
+  {
+    "id": "paperbolt_runners_starter",
+    "form": "harp",
+    "detail": "straps",
+    "colors": ["#48414d", "#b08a5e", "#dbc689", "#ffe0a0"],
+    "proportions": [0.75, 0.94, 0.93],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.24, 0.18],
+      "idle": [2.7, 0.025],
+      "build": 0.22,
+      "upgrade": 0.37
+    }
+  },
+  {
+    "id": "paperbolt_runners_specialty",
+    "form": "array",
+    "detail": "rail",
+    "colors": ["#535064", "#b5ada2", "#d7c3a2", "#ffd491"],
+    "proportions": [1.03, 1.01, 1.19],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.22, 0.15],
+      "idle": [2.1, 0.03],
+      "build": 0.26,
+      "upgrade": 0.45
+    }
+  },
+  {
+    "id": "paperbolt_runners_air",
+    "form": "relay",
+    "detail": "vents",
+    "colors": ["#51444f", "#a2947e", "#b86e54", "#ffc088"],
+    "proportions": [0.78, 1.18, 0.87],
+    "motion": {
+      "style": "spin",
+      "fire": [0.14, 0.14],
+      "idle": [1.6, 0.044],
+      "build": 0.22,
+      "upgrade": 0.41
+    }
+  },
+  {
+    "id": "quartz_choir_starter",
+    "form": "harp",
+    "detail": "crystal",
+    "colors": ["#4d415e", "#9f8eaf", "#b795c2", "#f5c8ff"],
+    "proportions": [0.82, 1.14, 0.93],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.23, 0.19],
+      "idle": [3, 0.041],
+      "build": 0.24,
+      "upgrade": 0.4
+    }
+  },
+  {
+    "id": "quartz_choir_specialty",
+    "form": "dish",
+    "detail": "rings",
+    "colors": ["#433b58", "#a197a8", "#d2aecf", "#ffdcfa"],
+    "proportions": [1.11, 1.03, 1.24],
+    "motion": {
+      "style": "windup",
+      "fire": [0.33, 0.27],
+      "idle": [3.9, 0.024],
+      "build": 0.31,
+      "upgrade": 0.59
+    }
+  },
+  {
+    "id": "quartz_choir_air",
+    "form": "obelisk",
+    "detail": "braces",
+    "colors": ["#594769", "#b395b4", "#896b9f", "#dfc7ff"],
+    "proportions": [0.76, 1.3, 0.78],
+    "motion": {
+      "style": "lift",
+      "fire": [0.3, 0.16],
+      "idle": [3.5, 0.059],
+      "build": 0.36,
+      "upgrade": 0.62
+    }
+  },
+  {
+    "id": "blue_current_starter",
+    "form": "coil",
+    "detail": "cables",
+    "colors": ["#303f54", "#798e9b", "#4588a0", "#8ceeff"],
+    "proportions": [0.76, 0.91, 0.86],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.2, 0.17],
+      "idle": [2.7, 0.043],
+      "build": 0.23,
+      "upgrade": 0.37
+    }
+  },
+  {
+    "id": "blue_current_specialty",
+    "form": "battery",
+    "detail": "vents",
+    "colors": ["#30475a", "#7f9aa2", "#a87950", "#73e5f3"],
+    "proportions": [0.99, 0.89, 1.16],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.28, 0.24],
+      "idle": [2.5, 0.023],
+      "build": 0.27,
+      "upgrade": 0.48
+    }
+  },
+  {
+    "id": "blue_current_air",
+    "form": "howitzer",
+    "detail": "vanes",
+    "colors": ["#283b51", "#849c9f", "#5cacaa", "#a4fff0"],
+    "proportions": [1.08, 1.16, 1.07],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.32, 0.22],
+      "idle": [3.1, 0.057],
+      "build": 0.34,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "gloam_engineers_starter",
+    "form": "obelisk",
+    "detail": "rail",
+    "colors": ["#343b42", "#8b9694", "#8a9b5d", "#e5ff9b"],
+    "proportions": [0.71, 0.88, 0.76],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.18, 0.15],
+      "idle": [2.4, 0.03],
+      "build": 0.21,
+      "upgrade": 0.4
+    }
+  },
+  {
+    "id": "gloam_engineers_specialty",
+    "form": "cradle",
+    "detail": "cables",
+    "colors": ["#303a44", "#7b8682", "#a6af6d", "#d9f692"],
+    "proportions": [1.07, 0.95, 1.18],
+    "motion": {
+      "style": "windup",
+      "fire": [0.3, 0.22],
+      "idle": [3.1, 0.026],
+      "build": 0.28,
+      "upgrade": 0.53
+    }
+  },
+  {
+    "id": "gloam_engineers_air",
+    "form": "relay",
+    "detail": "fins",
+    "colors": ["#3d4550", "#9c9e90", "#b6a165", "#ffed9d"],
+    "proportions": [0.79, 1.29, 0.85],
+    "motion": {
+      "style": "spin",
+      "fire": [0.22, 0.19],
+      "idle": [2.6, 0.049],
+      "build": 0.35,
+      "upgrade": 0.61
+    }
+  },
+  {
+    "id": "fulgur_fleet_starter",
+    "form": "coil",
+    "detail": "rivet",
+    "colors": ["#364350", "#878e86", "#b59a62", "#99e3f4"],
+    "proportions": [0.91, 0.81, 0.94],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.19, 0.15],
+      "idle": [2.9, 0.032],
+      "build": 0.23,
+      "upgrade": 0.41
+    }
+  },
+  {
+    "id": "fulgur_fleet_specialty",
+    "form": "howitzer",
+    "detail": "braces",
+    "colors": ["#313b46", "#77758a", "#ad825b", "#ffc78f"],
+    "proportions": [1.12, 1.03, 1.28],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.39, 0.33],
+      "idle": [3.7, 0.028],
+      "build": 0.4,
+      "upgrade": 0.67
+    }
+  },
+  {
+    "id": "fulgur_fleet_air",
+    "form": "ballista",
+    "detail": "rail",
+    "colors": ["#3e4754", "#aba69a", "#b9996b", "#ffe1a6"],
+    "proportions": [0.83, 1.25, 0.94],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.16, 0.14],
+      "idle": [1.9, 0.044],
+      "build": 0.3,
+      "upgrade": 0.5
+    }
+  },
+  {
+    "id": "cloudsmiths_starter",
+    "form": "beacon",
+    "detail": "rivet",
+    "colors": ["#423f49", "#898c9c", "#b57c67", "#ffc98f"],
+    "proportions": [0.73, 0.77, 0.79],
+    "motion": {
+      "style": "lift",
+      "fire": [0.18, 0.14],
+      "idle": [2.3, 0.034],
+      "build": 0.19,
+      "upgrade": 0.39
+    }
+  },
+  {
+    "id": "cloudsmiths_specialty",
+    "form": "brazier",
+    "detail": "vents",
+    "colors": ["#414653", "#9097aa", "#b87d57", "#ffad77"],
+    "proportions": [1.07, 0.98, 1.19],
+    "motion": {
+      "style": "windup",
+      "fire": [0.35, 0.27],
+      "idle": [3.4, 0.05],
+      "build": 0.32,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "cloudsmiths_air",
+    "form": "cradle",
+    "detail": "straps",
+    "colors": ["#394d59", "#9da8b8", "#75aaa9", "#b5f7ea"],
+    "proportions": [0.96, 1.21, 1.11],
+    "motion": {
+      "style": "lift",
+      "fire": [0.29, 0.21],
+      "idle": [3.7, 0.065],
+      "build": 0.36,
+      "upgrade": 0.63
+    }
+  },
+  {
+    "id": "scarlet_semaphore_starter",
+    "form": "relay",
+    "detail": "vanes",
+    "colors": ["#543b4b", "#9d8c9a", "#c86c67", "#ff9387"],
+    "proportions": [0.74, 1.13, 0.8],
+    "motion": {
+      "style": "spin",
+      "fire": [0.2, 0.18],
+      "idle": [2.2, 0.043],
+      "build": 0.23,
+      "upgrade": 0.42
+    }
+  },
+  {
+    "id": "scarlet_semaphore_specialty",
+    "form": "battery",
+    "detail": "teeth",
+    "colors": ["#4a3444", "#9c7c85", "#ac5651", "#ff8a70"],
+    "proportions": [1.02, 0.83, 1.08],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.13, 0.17],
+      "idle": [1.8, 0.025],
+      "build": 0.26,
+      "upgrade": 0.47
+    }
+  },
+  {
+    "id": "scarlet_semaphore_air",
+    "form": "array",
+    "detail": "fins",
+    "colors": ["#47364b", "#9d8698", "#c57a6c", "#ffaaa0"],
+    "proportions": [0.91, 1.27, 1.1],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.24, 0.25],
+      "idle": [3.1, 0.034],
+      "build": 0.34,
+      "upgrade": 0.61
+    }
+  },
+  {
+    "id": "indigo_ferrymen_starter",
+    "form": "harp",
+    "detail": "cables",
+    "colors": ["#373952", "#7784a3", "#6c80b4", "#a8ccff"],
+    "proportions": [0.78, 0.89, 0.91],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.22, 0.16],
+      "idle": [2.6, 0.048],
+      "build": 0.24,
+      "upgrade": 0.39
+    }
+  },
+  {
+    "id": "indigo_ferrymen_specialty",
+    "form": "coil",
+    "detail": "rings",
+    "colors": ["#3e3c5c", "#8595ac", "#8d8bc9", "#b9b8ff"],
+    "proportions": [0.97, 0.93, 1.12],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.28, 0.24],
+      "idle": [3.6, 0.054],
+      "build": 0.29,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "indigo_ferrymen_air",
+    "form": "brazier",
+    "detail": "rail",
+    "colors": ["#35394e", "#8794ae", "#8278ad", "#b9b6ff"],
+    "proportions": [0.87, 1.19, 1.02],
+    "motion": {
+      "style": "lift",
+      "fire": [0.31, 0.17],
+      "idle": [3.8, 0.062],
+      "build": 0.35,
+      "upgrade": 0.58
+    }
+  },
+  {
+    "id": "brass_aviary_starter",
+    "form": "beacon",
+    "detail": "vents",
+    "colors": ["#514442", "#a38e70", "#caa055", "#ffdb81"],
+    "proportions": [0.73, 0.8, 0.89],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.13, 0.12],
+      "idle": [2, 0.023],
+      "build": 0.21,
+      "upgrade": 0.34
+    }
+  },
+  {
+    "id": "brass_aviary_specialty",
+    "form": "ballista",
+    "detail": "braces",
+    "colors": ["#4e4039", "#a39677", "#b47d54", "#ffca87"],
+    "proportions": [1.11, 0.87, 1.24],
+    "motion": {
+      "style": "windup",
+      "fire": [0.37, 0.32],
+      "idle": [3, 0.027],
+      "build": 0.36,
+      "upgrade": 0.63
+    }
+  },
+  {
+    "id": "brass_aviary_air",
+    "form": "array",
+    "detail": "teeth",
+    "colors": ["#57483f", "#9a846c", "#c0a058", "#ffdf9a"],
+    "proportions": [0.96, 1.28, 1.14],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.23, 0.18],
+      "idle": [2.9, 0.04],
+      "build": 0.31,
+      "upgrade": 0.52
+    }
+  },
+  {
+    "id": "kitewrights_starter",
+    "form": "ballista",
+    "detail": "cables",
+    "colors": ["#474652", "#8b8d98", "#73a293", "#a8ead8"],
+    "proportions": [0.96, 0.88, 1.07],
+    "motion": {
+      "style": "windup",
+      "fire": [0.26, 0.2],
+      "idle": [2.9, 0.03],
+      "build": 0.23,
+      "upgrade": 0.43
+    }
+  },
+  {
+    "id": "kitewrights_specialty",
+    "form": "cradle",
+    "detail": "rail",
+    "colors": ["#4e4255", "#978799", "#9d789e", "#e4b2d8"],
+    "proportions": [1.04, 0.97, 1.18],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.23, 0.19],
+      "idle": [2.6, 0.044],
+      "build": 0.28,
+      "upgrade": 0.55
+    }
+  },
+  {
+    "id": "kitewrights_air",
+    "form": "dish",
+    "detail": "vanes",
+    "colors": ["#37434f", "#859ba1", "#76a6a3", "#bcfff0"],
+    "proportions": [0.87, 1.23, 1.06],
+    "motion": {
+      "style": "spin",
+      "fire": [0.14, 0.15],
+      "idle": [1.7, 0.067],
+      "build": 0.29,
+      "upgrade": 0.51
+    }
+  },
+  {
+    "id": "northwind_pilots_starter",
+    "form": "dish",
+    "detail": "runes",
+    "colors": ["#374a56", "#879fad", "#6a9ea8", "#99edf6"],
+    "proportions": [0.94, 0.84, 0.91],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.26, 0.13],
+      "idle": [3.5, 0.046],
+      "build": 0.25,
+      "upgrade": 0.46
+    }
+  },
+  {
+    "id": "northwind_pilots_specialty",
+    "form": "battery",
+    "detail": "rivet",
+    "colors": ["#3e4b59", "#90a2b3", "#888db5", "#c1d0ff"],
+    "proportions": [1.01, 0.99, 1.19],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.24, 0.2],
+      "idle": [2.9, 0.037],
+      "build": 0.32,
+      "upgrade": 0.56
+    }
+  },
+  {
+    "id": "northwind_pilots_air",
+    "form": "harp",
+    "detail": "vanes",
+    "colors": ["#3d4e59", "#9facbb", "#73adb9", "#b1fcff"],
+    "proportions": [0.78, 1.32, 0.96],
+    "motion": {
+      "style": "spin",
+      "fire": [0.25, 0.21],
+      "idle": [3.8, 0.072],
+      "build": 0.39,
+      "upgrade": 0.67
+    }
+  },
+  {
+    "id": "halo_salvagers_starter",
+    "form": "battery",
+    "detail": "straps",
+    "colors": ["#3f463f", "#858976", "#b08059", "#ffc58a"],
+    "proportions": [0.96, 0.78, 1],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.13, 0.15],
+      "idle": [1.5, 0.024],
+      "build": 0.19,
+      "upgrade": 0.37
+    }
+  },
+  {
+    "id": "halo_salvagers_specialty",
+    "form": "relay",
+    "detail": "rings",
+    "colors": ["#3a424d", "#86888b", "#bca369", "#ffe589"],
+    "proportions": [1.03, 0.93, 1.21],
+    "motion": {
+      "style": "windup",
+      "fire": [0.3, 0.26],
+      "idle": [2.6, 0.039],
+      "build": 0.3,
+      "upgrade": 0.59
+    }
+  },
+  {
+    "id": "halo_salvagers_air",
+    "form": "dish",
+    "detail": "cables",
+    "colors": ["#394b51", "#8f9588", "#ac8d65", "#b0ffe8"],
+    "proportions": [1.08, 1.15, 1.12],
+    "motion": {
+      "style": "spin",
+      "fire": [0.31, 0.24],
+      "idle": [2.8, 0.068],
+      "build": 0.35,
+      "upgrade": 0.63
+    }
+  },
+  {
+    "id": "ashwing_caravan_starter",
+    "form": "brazier",
+    "detail": "teeth",
+    "colors": ["#4b3a41", "#878083", "#b87357", "#ff8f69"],
+    "proportions": [0.87, 0.82, 0.89],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.24, 0.16],
+      "idle": [2.5, 0.051],
+      "build": 0.21,
+      "upgrade": 0.39
+    }
+  },
+  {
+    "id": "ashwing_caravan_specialty",
+    "form": "howitzer",
+    "detail": "rings",
+    "colors": ["#4d3f44", "#8c7d77", "#a46950", "#ffa364"],
+    "proportions": [1.09, 0.92, 1.23],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.34, 0.29],
+      "idle": [3.3, 0.03],
+      "build": 0.33,
+      "upgrade": 0.6
+    }
+  },
+  {
+    "id": "ashwing_caravan_air",
+    "form": "array",
+    "detail": "vanes",
+    "colors": ["#573e48", "#9a857f", "#be8266", "#ffc188"],
+    "proportions": [0.95, 1.26, 1.16],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.25, 0.23],
+      "idle": [3, 0.053],
+      "build": 0.36,
+      "upgrade": 0.65
+    }
+  },
+  {
+    "id": "aster_observatory_starter",
+    "form": "obelisk",
+    "detail": "rivet",
+    "colors": ["#393c5a", "#8b91b1", "#b59c70", "#f5da9c"],
+    "proportions": [0.72, 1.12, 0.78],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.26, 0.17],
+      "idle": [3.3, 0.039],
+      "build": 0.26,
+      "upgrade": 0.42
+    }
+  },
+  {
+    "id": "aster_observatory_specialty",
+    "form": "array",
+    "detail": "crystal",
+    "colors": ["#353751", "#8998ba", "#9aaece", "#d6dfff"],
+    "proportions": [1.05, 1.23, 1.26],
+    "motion": {
+      "style": "windup",
+      "fire": [0.4, 0.32],
+      "idle": [3.95, 0.048],
+      "build": 0.4,
+      "upgrade": 0.69
+    }
+  },
+  {
+    "id": "aster_observatory_air",
+    "form": "harp",
+    "detail": "runes",
+    "colors": ["#443d5d", "#9a94b5", "#c0abda", "#ebdcff"],
+    "proportions": [0.84, 1.3, 0.93],
+    "motion": {
+      "style": "lift",
+      "fire": [0.27, 0.16],
+      "idle": [3.6, 0.063],
+      "build": 0.35,
+      "upgrade": 0.56
+    }
+  },
+  {
+    "id": "frost_gull_alliance_starter",
+    "form": "obelisk",
+    "detail": "crystal",
+    "colors": ["#405765", "#8ca8b4", "#7fb0bd", "#b1f9f5"],
+    "proportions": [0.7, 1.08, 0.74],
+    "motion": {
+      "style": "pulse",
+      "fire": [0.23, 0.14],
+      "idle": [3.4, 0.044],
+      "build": 0.24,
+      "upgrade": 0.43
+    }
+  },
+  {
+    "id": "frost_gull_alliance_specialty",
+    "form": "howitzer",
+    "detail": "rail",
+    "colors": ["#3c515b", "#8ea2a9", "#aa8f82", "#ffb491"],
+    "proportions": [1.12, 0.9, 1.24],
+    "motion": {
+      "style": "recoil",
+      "fire": [0.41, 0.34],
+      "idle": [3.6, 0.029],
+      "build": 0.38,
+      "upgrade": 0.68
+    }
+  },
+  {
+    "id": "frost_gull_alliance_air",
+    "form": "relay",
+    "detail": "straps",
+    "colors": ["#3c525e", "#97afb8", "#8db8b7", "#c0fff1"],
+    "proportions": [0.81, 1.28, 0.86],
+    "motion": {
+      "style": "tilt",
+      "fire": [0.15, 0.13],
+      "idle": [2, 0.044],
+      "build": 0.31,
+      "upgrade": 0.54
+    }
+  }
+]

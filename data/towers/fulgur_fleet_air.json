@@ -1,0 +1,19 @@
+{
+  "id": "fulgur_fleet_air",
+  "name": "Mast Hook",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 48,
+  "range": 7.68,
+  "damage": 160.0,
+  "cooldown": 0.395,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 284,
+    "range": 7.82,
+    "damage": 361.8,
+    "cooldown": 0.201
+  }
+}

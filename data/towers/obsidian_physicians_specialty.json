@@ -1,0 +1,19 @@
+{
+  "id": "obsidian_physicians_specialty",
+  "name": "Scalpel Frame",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "range": 5.52,
+  "damage": 61.27,
+  "cooldown": 0.365,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 333,
+    "range": 6.2,
+    "damage": 248.4,
+    "cooldown": 0.186
+  }
+}

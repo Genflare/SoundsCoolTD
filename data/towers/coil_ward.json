@@ -1,0 +1,29 @@
+{
+  "id": "coil_ward",
+  "name": "Coil Ward",
+  "role": "Arc with one bounce",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 10,
+  "damage": 33.5,
+  "damage_base": 25,
+  "damage_dice": 1,
+  "damage_sides": 16,
+  "cooldown": 0.7,
+  "range": 3.90625,
+  "damage_type": "siege",
+  "chain": 1,
+  "chain_range": 1.9,
+  "chain_scale": 0.65,
+  "upgrade": {
+    "cost": 200,
+    "damage": 275,
+    "damage_base": 274,
+    "damage_dice": 1,
+    "damage_sides": 1,
+    "cooldown": 0.1,
+    "range": 3.90625,
+    "damage_type": "chaos"
+  }
+}

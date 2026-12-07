@@ -1,0 +1,23 @@
+{
+  "id": "sunken_bells_specialty",
+  "name": "Resonance Mortar",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 54,
+  "range": 5.62,
+  "damage": 104.25,
+  "cooldown": 0.71,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 387,
+    "range": 5.71,
+    "damage": 347.67,
+    "cooldown": 0.362,
+    "chain": 2
+  }
+}

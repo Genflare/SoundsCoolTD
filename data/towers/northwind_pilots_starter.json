@@ -1,0 +1,22 @@
+{
+  "id": "northwind_pilots_starter",
+  "name": "Ground Compass",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 11,
+  "range": 6.22,
+  "damage": 29.0,
+  "cooldown": 0.685,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 229,
+    "range": 7.02,
+    "damage": 290.36,
+    "cooldown": 0.253,
+    "slow": 0.39
+  }
+}

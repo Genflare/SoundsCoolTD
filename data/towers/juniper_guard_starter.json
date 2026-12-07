@@ -1,0 +1,19 @@
+{
+  "id": "juniper_guard_starter",
+  "name": "Needle Post",
+  "role": "Long-reach marksman",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 8,
+  "range": 6.0,
+  "damage": 18.5,
+  "cooldown": 0.47,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 175,
+    "range": 6.8,
+    "damage": 242.76,
+    "cooldown": 0.174
+  }
+}

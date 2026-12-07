@@ -1,0 +1,23 @@
+{
+  "id": "cloudsmiths_specialty",
+  "name": "Weather Crucible",
+  "role": "Splash and lingering fire",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 42,
+  "range": 6.65,
+  "damage": 96.0,
+  "cooldown": 0.805,
+  "damage_type": "spells",
+  "splash": 1.43,
+  "burn_damage": 18,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 333,
+    "range": 7.22,
+    "damage": 451.08,
+    "cooldown": 0.411,
+    "burn_damage": 216
+  }
+}

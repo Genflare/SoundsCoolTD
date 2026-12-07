@@ -1,0 +1,28 @@
+{
+  "id": "prism_mortar",
+  "name": "Prism Mortar",
+  "role": "Wide splash",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 40,
+  "damage": 105,
+  "damage_base": 104,
+  "damage_dice": 1,
+  "damage_sides": 1,
+  "cooldown": 1,
+  "range": 5.2,
+  "damage_type": "siege",
+  "splash": 0.859,
+  "upgrade": {
+    "cost": 500,
+    "damage": 801,
+    "damage_base": 700,
+    "damage_dice": 2,
+    "damage_sides": 100,
+    "cooldown": 0.1,
+    "range": 7.03125,
+    "damage_type": "chaos",
+    "splash": 1.15965
+  }
+}

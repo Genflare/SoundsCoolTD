@@ -1,0 +1,26 @@
+{
+  "id": "sky_pylon",
+  "name": "Sky Pylon",
+  "role": "Rapid anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "damage": 225,
+  "damage_base": 224,
+  "damage_dice": 1,
+  "damage_sides": 1,
+  "cooldown": 0.36,
+  "range": 7,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 250,
+    "damage": 801,
+    "damage_base": 800,
+    "damage_dice": 1,
+    "damage_sides": 1,
+    "cooldown": 0.2,
+    "range": 7.03125,
+    "damage_type": "pierce"
+  }
+}

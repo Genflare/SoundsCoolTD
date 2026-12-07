@@ -1,0 +1,19 @@
+{
+  "id": "kitewrights_air",
+  "name": "Kite Sentinel",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 52,
+  "range": 6.83,
+  "damage": 55.0,
+  "cooldown": 0.395,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 284,
+    "range": 8.03,
+    "damage": 322.2,
+    "cooldown": 0.201
+  }
+}

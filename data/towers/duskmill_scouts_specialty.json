@@ -1,0 +1,23 @@
+{
+  "id": "duskmill_scouts_specialty",
+  "name": "Mill Repeater",
+  "role": "Splash and lingering fire",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 50,
+  "range": 5.6,
+  "damage": 98,
+  "cooldown": 0.77,
+  "damage_type": "spells",
+  "splash": 1.43,
+  "burn_damage": 18,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 315,
+    "range": 6.8,
+    "damage": 506.52,
+    "cooldown": 0.393,
+    "burn_damage": 216
+  }
+}

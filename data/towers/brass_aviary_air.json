@@ -1,0 +1,19 @@
+{
+  "id": "brass_aviary_air",
+  "name": "Raptor Rack",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 48,
+  "range": 8.82,
+  "damage": 65.52,
+  "cooldown": 0.78,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 266,
+    "range": 10.02,
+    "damage": 589.68,
+    "cooldown": 0.398
+  }
+}

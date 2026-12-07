@@ -1,0 +1,19 @@
+{
+  "id": "flintwatch_air",
+  "name": "Ridge Optic",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "range": 9.55,
+  "damage": 272,
+  "cooldown": 0.66,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 284,
+    "range": 9.6,
+    "damage": 628.29,
+    "cooldown": 0.416
+  }
+}

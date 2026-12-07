@@ -1,0 +1,28 @@
+{
+  "id": "kiln_cannon",
+  "name": "Kiln Cannon",
+  "role": "Siege blast against armor",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 40,
+  "damage": 120,
+  "damage_base": 114,
+  "damage_dice": 1,
+  "damage_sides": 11,
+  "cooldown": 0.7,
+  "range": 4.5,
+  "damage_type": "normal",
+  "splash": 0.586,
+  "upgrade": {
+    "cost": 550,
+    "damage": 900.5,
+    "damage_base": 850,
+    "damage_dice": 1,
+    "damage_sides": 100,
+    "cooldown": 0.3,
+    "range": 7.8125,
+    "damage_type": "chaos",
+    "splash": 0.7911
+  }
+}

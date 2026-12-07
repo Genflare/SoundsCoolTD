@@ -1,0 +1,19 @@
+{
+  "id": "duskmill_scouts_starter",
+  "name": "Dust Sling",
+  "role": "Fast repeat fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 10,
+  "range": 5.63,
+  "damage": 14.9,
+  "cooldown": 0.4,
+  "damage_type": "normal",
+  "upgrade": {
+    "cost": 211,
+    "range": 6.43,
+    "damage": 214.2,
+    "cooldown": 0.148
+  }
+}

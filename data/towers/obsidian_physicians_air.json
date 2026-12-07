@@ -1,0 +1,19 @@
+{
+  "id": "obsidian_physicians_air",
+  "name": "Blackglass Optic",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 44,
+  "range": 8.61,
+  "damage": 69.81,
+  "cooldown": 0.85,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 302,
+    "range": 9.81,
+    "damage": 628.29,
+    "cooldown": 0.433
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rust_orchard_specialty",
+  "name": "Oxide Trebuchet",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.17,
+  "damage": 72.84,
+  "cooldown": 0.595,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 369,
+    "range": 6.7,
+    "damage": 267.57,
+    "cooldown": 0.303,
+    "shred": 13
+  }
+}

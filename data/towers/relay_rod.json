@@ -1,0 +1,26 @@
+{
+  "id": "relay_rod",
+  "name": "Relay Rod",
+  "role": "Long-range focus fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "damage": 111,
+  "damage_base": 103,
+  "damage_dice": 1,
+  "damage_sides": 15,
+  "cooldown": 0.7,
+  "range": 6.25,
+  "damage_type": "hero",
+  "upgrade": {
+    "cost": 575,
+    "damage": 325.5,
+    "damage_base": 300,
+    "damage_dice": 1,
+    "damage_sides": 50,
+    "cooldown": 0.1,
+    "range": 6.25,
+    "damage_type": "chaos"
+  }
+}

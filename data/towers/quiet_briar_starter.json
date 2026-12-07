@@ -1,0 +1,22 @@
+{
+  "id": "quiet_briar_starter",
+  "name": "Briar Fence",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 12,
+  "range": 5.8,
+  "damage": 21.01,
+  "cooldown": 0.72,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 247,
+    "range": 6.6,
+    "damage": 290.36,
+    "cooldown": 0.266,
+    "slow": 0.39
+  }
+}

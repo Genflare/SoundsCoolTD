@@ -1,0 +1,19 @@
+{
+  "id": "moss_oath_air",
+  "name": "Seed Lantern",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 44,
+  "range": 6.41,
+  "damage": 51.3,
+  "cooldown": 0.29,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 230,
+    "range": 7.61,
+    "damage": 381.6,
+    "cooldown": 0.148
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pearl_couriers_air",
+  "name": "Wind Repeater",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 44,
+  "range": 6.41,
+  "damage": 65,
+  "cooldown": 0.43,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 302,
+    "range": 7.61,
+    "damage": 342.0,
+    "cooldown": 0.219
+  }
+}

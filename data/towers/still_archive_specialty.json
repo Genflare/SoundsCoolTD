@@ -1,0 +1,19 @@
+{
+  "id": "still_archive_specialty",
+  "name": "Restoration Press",
+  "role": "Concentrated boss fire",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.8,
+  "damage": 118.75,
+  "cooldown": 0.61,
+  "damage_type": "chaos",
+  "upgrade": {
+    "cost": 315,
+    "range": 8.0,
+    "damage": 1068.75,
+    "cooldown": 0.311
+  }
+}

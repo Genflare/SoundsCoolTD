@@ -1,0 +1,20 @@
+{
+  "id": "blue_current_air",
+  "name": "Storm Sail",
+  "role": "Splash against clustered flyers",
+  "target": "air",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 40,
+  "range": 6.8,
+  "damage": 62.0,
+  "cooldown": 0.585,
+  "damage_type": "siege",
+  "splash": 1.27,
+  "upgrade": {
+    "cost": 248,
+    "range": 8.0,
+    "damage": 451.08,
+    "cooldown": 0.298
+  }
+}

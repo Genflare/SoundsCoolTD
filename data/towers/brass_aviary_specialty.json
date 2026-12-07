@@ -1,0 +1,20 @@
+{
+  "id": "brass_aviary_specialty",
+  "name": "Roost Catapult",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 54,
+  "range": 5.82,
+  "damage": 126.0,
+  "cooldown": 0.76,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 387,
+    "range": 5.91,
+    "damage": 393.48,
+    "cooldown": 0.388
+  }
+}

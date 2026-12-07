@@ -1,0 +1,22 @@
+{
+  "id": "still_archive_starter",
+  "name": "Archive Seal",
+  "role": "Reduces the target’s armor",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 10,
+  "range": 6.13,
+  "damage": 19.89,
+  "cooldown": 0.56,
+  "damage_type": "chaos",
+  "shred": 4,
+  "shred_time": 2.4,
+  "upgrade": {
+    "cost": 211,
+    "range": 6.93,
+    "damage": 338.13,
+    "cooldown": 0.207,
+    "shred": 10
+  }
+}

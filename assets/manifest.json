@@ -1,0 +1,28 @@
+{
+  "models": {
+    "enemy": {
+      "scout": "",
+      "runner": "",
+      "heavy": "",
+      "flyer": "",
+      "boss": ""
+    },
+    "scenery": {
+      "pine": "",
+      "cliff": "",
+      "gate": ""
+    }
+  },
+  "audio": {
+    "build": "res://assets/audio/build.wav",
+    "upgrade": "res://assets/audio/upgrade.wav",
+    "bolt": "res://assets/audio/bolt.wav",
+    "mortar": "res://assets/audio/mortar.wav",
+    "spire": "res://assets/audio/spire.wav",
+    "handoff": "res://assets/audio/handoff.wav",
+    "leak": "res://assets/audio/leak.wav",
+    "wave": "res://assets/audio/wave.wav",
+    "win": "res://assets/audio/win.wav",
+    "loss": "res://assets/audio/loss.wav"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "glacial_cartographers_air",
+  "name": "Mapstar Lens",
+  "role": "Rapid tracking against flyers",
+  "target": "air",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 40,
+  "range": 6.2,
+  "damage": 33.6,
+  "cooldown": 0.395,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 284,
+    "range": 7.4,
+    "damage": 302.4,
+    "cooldown": 0.201
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "paperbolt_runners_starter",
+  "name": "Folded Coil",
+  "role": "Bounces to nearby enemies",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 11,
+  "range": 4.3,
+  "damage": 17.64,
+  "cooldown": 0.675,
+  "damage_type": "normal",
+  "chain": 1,
+  "chain_range": 1.85,
+  "chain_scale": 0.64,
+  "upgrade": {
+    "cost": 229,
+    "range": 5.1,
+    "damage": 299.88,
+    "cooldown": 0.25,
+    "chain": 1
+  }
+}

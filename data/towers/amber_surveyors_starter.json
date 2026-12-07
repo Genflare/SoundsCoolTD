@@ -1,0 +1,19 @@
+{
+  "id": "amber_surveyors_starter",
+  "name": "Survey Post",
+  "role": "Long-reach marksman",
+  "target": "both",
+  "visual": "bolt",
+  "enabled": true,
+  "cost": 12,
+  "range": 6.0,
+  "damage": 21,
+  "cooldown": 0.61,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 247,
+    "range": 6.8,
+    "damage": 306.34,
+    "cooldown": 0.226
+  }
+}

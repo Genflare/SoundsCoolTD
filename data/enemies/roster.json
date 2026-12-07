@@ -1,0 +1,52 @@
+[
+  {
+    "id": "scout",
+    "name": "Scout",
+    "hp": 28,
+    "speed": 2.35,
+    "bounty": 1,
+    "route": "ground",
+    "visual": "scout",
+    "enabled": true
+  },
+  {
+    "id": "runner",
+    "name": "Runner",
+    "hp": 42,
+    "speed": 3.65,
+    "bounty": 2,
+    "route": "ground",
+    "visual": "runner",
+    "enabled": true
+  },
+  {
+    "id": "heavy",
+    "name": "Heavy",
+    "hp": 118,
+    "speed": 1.8,
+    "bounty": 3,
+    "route": "ground",
+    "visual": "heavy",
+    "enabled": true
+  },
+  {
+    "id": "flyer",
+    "name": "Flyer",
+    "hp": 51,
+    "speed": 2.75,
+    "bounty": 2,
+    "route": "air",
+    "visual": "flyer",
+    "enabled": true
+  },
+  {
+    "id": "boss",
+    "name": "Colossus",
+    "hp": 930,
+    "speed": 1.55,
+    "bounty": 12,
+    "route": "ground",
+    "visual": "boss",
+    "enabled": true
+  }
+]

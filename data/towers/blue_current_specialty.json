@@ -1,0 +1,20 @@
+{
+  "id": "blue_current_specialty",
+  "name": "Flood Electrode",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 46,
+  "range": 6.1,
+  "damage": 104.0,
+  "cooldown": 0.725,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 369,
+    "range": 6.33,
+    "damage": 413.91,
+    "cooldown": 0.37
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "cloudhook",
+  "name": "Cloudhook",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "damage": 87,
+  "damage_base": 70,
+  "damage_dice": 2,
+  "damage_sides": 16,
+  "cooldown": 0.7,
+  "range": 7.8125,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 350,
+    "damage": 852,
+    "damage_base": 800,
+    "damage_dice": 2,
+    "damage_sides": 51,
+    "cooldown": 1,
+    "range": 6.25,
+    "damage_type": "chaos"
+  }
+}

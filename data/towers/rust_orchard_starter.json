@@ -1,0 +1,22 @@
+{
+  "id": "rust_orchard_starter",
+  "name": "Rust Fruit",
+  "role": "Burns targets over time",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 8,
+  "range": 5.67,
+  "damage": 18.9,
+  "cooldown": 0.51,
+  "damage_type": "magic",
+  "burn_damage": 10,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 175,
+    "range": 6.23,
+    "damage": 243.44,
+    "cooldown": 0.189,
+    "burn_damage": 90
+  }
+}

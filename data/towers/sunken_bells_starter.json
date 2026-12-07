@@ -1,0 +1,20 @@
+{
+  "id": "sunken_bells_starter",
+  "name": "Bell Drop",
+  "role": "Clusters take splash damage",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 9,
+  "range": 4.5,
+  "damage": 23.75,
+  "cooldown": 0.655,
+  "damage_type": "siege",
+  "splash": 1.21,
+  "upgrade": {
+    "cost": 193,
+    "range": 5.3,
+    "damage": 403.75,
+    "cooldown": 0.242
+  }
+}

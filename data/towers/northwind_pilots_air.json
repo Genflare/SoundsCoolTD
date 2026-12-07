@@ -1,0 +1,22 @@
+{
+  "id": "northwind_pilots_air",
+  "name": "Gale Seeker",
+  "role": "Slows flyers within range",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 40,
+  "range": 7.2,
+  "damage": 84.0,
+  "cooldown": 0.78,
+  "damage_type": "magic",
+  "slow": 0.32,
+  "slow_time": 1.9,
+  "upgrade": {
+    "cost": 302,
+    "range": 8.4,
+    "damage": 547.2,
+    "cooldown": 0.398,
+    "slow": 0.41
+  }
+}

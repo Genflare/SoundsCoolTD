@@ -1,0 +1,613 @@
+[
+  {
+    "id": "hearthward",
+    "name": "Hearthward",
+    "description": "Disciplined marksmen punish long corridors.",
+    "color": "#ebac5c",
+    "towers": [
+      "boltpost",
+      "longbow_stand",
+      "sky_pylon"
+    ],
+    "enabled": true,
+    "family": "Marksmen"
+  },
+  {
+    "id": "frostglass",
+    "name": "Frostglass",
+    "description": "Ice control and splash reward tight switchbacks.",
+    "color": "#78d9ed",
+    "towers": [
+      "shard_beacon",
+      "prism_mortar",
+      "rime_spire"
+    ],
+    "enabled": true,
+    "family": "Control"
+  },
+  {
+    "id": "cinderforged",
+    "name": "Cinderforged",
+    "description": "Short-range fire dominates corners and choke points.",
+    "color": "#ff826d",
+    "towers": [
+      "ember_pot",
+      "kiln_cannon",
+      "spark_fan"
+    ],
+    "enabled": true,
+    "family": "Artillery"
+  },
+  {
+    "id": "stormthread",
+    "name": "Stormthread",
+    "description": "Arcing strikes and long reach favor overlapping lanes.",
+    "color": "#c8a2ff",
+    "towers": [
+      "coil_ward",
+      "relay_rod",
+      "cloudhook"
+    ],
+    "enabled": true,
+    "family": "Arc"
+  },
+  {
+    "id": "juniper_guard",
+    "name": "Juniper Guard",
+    "family": "Marksmen",
+    "description": "Long-reach marksman. Reduces the target’s armor. Long-range anti-air.",
+    "color": "#eb8686",
+    "towers": [
+      "juniper_guard_starter",
+      "juniper_guard_specialty",
+      "juniper_guard_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "tin_lantern_guild",
+    "name": "Tin Lantern Guild",
+    "family": "Marksmen",
+    "description": "Fast repeat fire. Bounces to nearby enemies. Splash against clustered flyers.",
+    "color": "#86eba2",
+    "towers": [
+      "tin_lantern_guild_starter",
+      "tin_lantern_guild_specialty",
+      "tin_lantern_guild_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "flintwatch",
+    "name": "Flintwatch",
+    "family": "Marksmen",
+    "description": "Long-reach marksman. Heavy shots and armor control. Long-range anti-air.",
+    "color": "#bf86eb",
+    "towers": [
+      "flintwatch_starter",
+      "flintwatch_specialty",
+      "flintwatch_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pearl_couriers",
+    "name": "Pearl Couriers",
+    "family": "Marksmen",
+    "description": "Fast repeat fire. Slows the lead enemy. Rapid tracking against flyers.",
+    "color": "#ebdb86",
+    "towers": [
+      "pearl_couriers_starter",
+      "pearl_couriers_specialty",
+      "pearl_couriers_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "amber_surveyors",
+    "name": "Amber Surveyors",
+    "family": "Marksmen",
+    "description": "Long-reach marksman. Concentrated boss fire. Slows flyers within range.",
+    "color": "#86ddeb",
+    "towers": [
+      "amber_surveyors_starter",
+      "amber_surveyors_specialty",
+      "amber_surveyors_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "hollowreed_wardens",
+    "name": "Hollowreed Wardens",
+    "family": "Marksmen",
+    "description": "Fast repeat fire. Fires at several targets. Long-range anti-air.",
+    "color": "#eb86c1",
+    "towers": [
+      "hollowreed_wardens_starter",
+      "hollowreed_wardens_specialty",
+      "hollowreed_wardens_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "whitecap_regiment",
+    "name": "Whitecap Regiment",
+    "family": "Marksmen",
+    "description": "Long-reach marksman. Fires at several targets. Rapid tracking against flyers.",
+    "color": "#a4eb86",
+    "towers": [
+      "whitecap_regiment_starter",
+      "whitecap_regiment_specialty",
+      "whitecap_regiment_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "duskmill_scouts",
+    "name": "Duskmill Scouts",
+    "family": "Marksmen",
+    "description": "Fast repeat fire. Splash and lingering fire. Splash against clustered flyers.",
+    "color": "#8687eb",
+    "towers": [
+      "duskmill_scouts_starter",
+      "duskmill_scouts_specialty",
+      "duskmill_scouts_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "red_sash_company",
+    "name": "Red Sash Company",
+    "family": "Marksmen",
+    "description": "Long-reach marksman. Bounces to nearby enemies. Rapid tracking against flyers.",
+    "color": "#eba186",
+    "towers": [
+      "red_sash_company_starter",
+      "red_sash_company_specialty",
+      "red_sash_company_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "lantern_coast",
+    "name": "Lantern Coast",
+    "family": "Artillery",
+    "description": "Clusters take splash damage. Splash and lingering fire. Splash against clustered flyers.",
+    "color": "#86ebbd",
+    "towers": [
+      "lantern_coast_starter",
+      "lantern_coast_specialty",
+      "lantern_coast_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "copper_quarries",
+    "name": "Copper Quarries",
+    "family": "Artillery",
+    "description": "Clusters take splash damage. Reduces the target’s armor. Long-range anti-air.",
+    "color": "#da86eb",
+    "towers": [
+      "copper_quarries_starter",
+      "copper_quarries_specialty",
+      "copper_quarries_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "grey_crucible",
+    "name": "Grey Crucible",
+    "family": "Artillery",
+    "description": "Burns targets over time. Heavy shots and armor control. Splash against clustered flyers.",
+    "color": "#dfeb86",
+    "towers": [
+      "grey_crucible_starter",
+      "grey_crucible_specialty",
+      "grey_crucible_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "basalt_foundry",
+    "name": "Basalt Foundry",
+    "family": "Artillery",
+    "description": "Clusters take splash damage. Heavy shots and armor control. Rapid tracking against flyers.",
+    "color": "#86c2eb",
+    "towers": [
+      "basalt_foundry_starter",
+      "basalt_foundry_specialty",
+      "basalt_foundry_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "saltstone_legion",
+    "name": "Saltstone Legion",
+    "family": "Artillery",
+    "description": "Clusters take splash damage. Slows the lead enemy. Slows flyers within range.",
+    "color": "#eb86a6",
+    "towers": [
+      "saltstone_legion_starter",
+      "saltstone_legion_specialty",
+      "saltstone_legion_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "kilnrail_company",
+    "name": "Kilnrail Company",
+    "family": "Artillery",
+    "description": "Burns targets over time. Fires at several targets. Long-range anti-air.",
+    "color": "#89eb86",
+    "towers": [
+      "kilnrail_company_starter",
+      "kilnrail_company_specialty",
+      "kilnrail_company_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "rust_orchard",
+    "name": "Rust Orchard",
+    "family": "Artillery",
+    "description": "Burns targets over time. Reduces the target’s armor. Splash against clustered flyers.",
+    "color": "#9f86eb",
+    "towers": [
+      "rust_orchard_starter",
+      "rust_orchard_specialty",
+      "rust_orchard_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sunken_bells",
+    "name": "Sunken Bells",
+    "family": "Artillery",
+    "description": "Clusters take splash damage. Bounces to nearby enemies. Long-range anti-air.",
+    "color": "#ebbc86",
+    "towers": [
+      "sunken_bells_starter",
+      "sunken_bells_specialty",
+      "sunken_bells_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "ochre_jackals",
+    "name": "Ochre Jackals",
+    "family": "Artillery",
+    "description": "Burns targets over time. Concentrated boss fire. Splash against clustered flyers.",
+    "color": "#86ebd8",
+    "towers": [
+      "ochre_jackals_starter",
+      "ochre_jackals_specialty",
+      "ochre_jackals_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "snowwell_circle",
+    "name": "Snowwell Circle",
+    "family": "Control",
+    "description": "Slows the lead enemy. Clusters take splash damage. Slows flyers within range.",
+    "color": "#eb86e1",
+    "towers": [
+      "snowwell_circle_starter",
+      "snowwell_circle_specialty",
+      "snowwell_circle_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "moss_oath",
+    "name": "Moss Oath",
+    "family": "Control",
+    "description": "Reduces the target’s armor. Fires at several targets. Rapid tracking against flyers.",
+    "color": "#c4eb86",
+    "towers": [
+      "moss_oath_starter",
+      "moss_oath_specialty",
+      "moss_oath_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pale_fen_coven",
+    "name": "Pale Fen Coven",
+    "family": "Control",
+    "description": "Burns targets over time. Slows the lead enemy. Slows flyers within range.",
+    "color": "#86a7eb",
+    "towers": [
+      "pale_fen_coven_starter",
+      "pale_fen_coven_specialty",
+      "pale_fen_coven_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "moonwater_company",
+    "name": "Moonwater Company",
+    "family": "Control",
+    "description": "Slows the lead enemy. Bounces to nearby enemies. Long-range anti-air.",
+    "color": "#eb868b",
+    "towers": [
+      "moonwater_company_starter",
+      "moonwater_company_specialty",
+      "moonwater_company_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "glacial_cartographers",
+    "name": "Glacial Cartographers",
+    "family": "Control",
+    "description": "Slows the lead enemy. Concentrated boss fire. Rapid tracking against flyers.",
+    "color": "#86eb9d",
+    "towers": [
+      "glacial_cartographers_starter",
+      "glacial_cartographers_specialty",
+      "glacial_cartographers_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "obsidian_physicians",
+    "name": "Obsidian Physicians",
+    "family": "Control",
+    "description": "Reduces the target’s armor. Fast repeat fire. Long-range anti-air.",
+    "color": "#ba86eb",
+    "towers": [
+      "obsidian_physicians_starter",
+      "obsidian_physicians_specialty",
+      "obsidian_physicians_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "quiet_briar",
+    "name": "Quiet Briar",
+    "family": "Control",
+    "description": "Slows the lead enemy. Splash and lingering fire. Splash against clustered flyers.",
+    "color": "#ebd686",
+    "towers": [
+      "quiet_briar_starter",
+      "quiet_briar_specialty",
+      "quiet_briar_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "vesper_ring",
+    "name": "Vesper Ring",
+    "family": "Control",
+    "description": "Reduces the target’s armor. Slows the lead enemy. Slows flyers within range.",
+    "color": "#86e2eb",
+    "towers": [
+      "vesper_ring_starter",
+      "vesper_ring_specialty",
+      "vesper_ring_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "whitewater_order",
+    "name": "Whitewater Order",
+    "family": "Control",
+    "description": "Slows the lead enemy. Heavy shots and armor control. Long-range anti-air.",
+    "color": "#eb86c6",
+    "towers": [
+      "whitewater_order_starter",
+      "whitewater_order_specialty",
+      "whitewater_order_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "still_archive",
+    "name": "Still Archive",
+    "family": "Control",
+    "description": "Reduces the target’s armor. Concentrated boss fire. Slows flyers within range.",
+    "color": "#a9eb86",
+    "towers": [
+      "still_archive_starter",
+      "still_archive_specialty",
+      "still_archive_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "paperbolt_runners",
+    "name": "Paperbolt Runners",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Fires at several targets. Rapid tracking against flyers.",
+    "color": "#868ceb",
+    "towers": [
+      "paperbolt_runners_starter",
+      "paperbolt_runners_specialty",
+      "paperbolt_runners_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "quartz_choir",
+    "name": "Quartz Choir",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Concentrated boss fire. Slows flyers within range.",
+    "color": "#eb9c86",
+    "towers": [
+      "quartz_choir_starter",
+      "quartz_choir_specialty",
+      "quartz_choir_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "blue_current",
+    "name": "Blue Current",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Clusters take splash damage. Splash against clustered flyers.",
+    "color": "#86ebb8",
+    "towers": [
+      "blue_current_starter",
+      "blue_current_specialty",
+      "blue_current_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "gloam_engineers",
+    "name": "Gloam Engineers",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Reduces the target’s armor. Long-range anti-air.",
+    "color": "#d586eb",
+    "towers": [
+      "gloam_engineers_starter",
+      "gloam_engineers_specialty",
+      "gloam_engineers_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "fulgur_fleet",
+    "name": "Fulgur Fleet",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Heavy shots and armor control. Rapid tracking against flyers.",
+    "color": "#e4eb86",
+    "towers": [
+      "fulgur_fleet_starter",
+      "fulgur_fleet_specialty",
+      "fulgur_fleet_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "cloudsmiths",
+    "name": "Cloudsmiths",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Splash and lingering fire. Slows flyers within range.",
+    "color": "#86c7eb",
+    "towers": [
+      "cloudsmiths_starter",
+      "cloudsmiths_specialty",
+      "cloudsmiths_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "scarlet_semaphore",
+    "name": "Scarlet Semaphore",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Fast repeat fire. Long-range anti-air.",
+    "color": "#eb86ab",
+    "towers": [
+      "scarlet_semaphore_starter",
+      "scarlet_semaphore_specialty",
+      "scarlet_semaphore_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "indigo_ferrymen",
+    "name": "Indigo Ferrymen",
+    "family": "Arc",
+    "description": "Bounces to nearby enemies. Slows the lead enemy. Splash against clustered flyers.",
+    "color": "#8eeb86",
+    "towers": [
+      "indigo_ferrymen_starter",
+      "indigo_ferrymen_specialty",
+      "indigo_ferrymen_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "brass_aviary",
+    "name": "Brass Aviary",
+    "family": "Sky",
+    "description": "Fast repeat fire. Clusters take splash damage. Long-range anti-air.",
+    "color": "#9a86eb",
+    "towers": [
+      "brass_aviary_starter",
+      "brass_aviary_specialty",
+      "brass_aviary_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "kitewrights",
+    "name": "Kitewrights",
+    "family": "Sky",
+    "description": "Long-reach marksman. Fires at several targets. Rapid tracking against flyers.",
+    "color": "#ebb686",
+    "towers": [
+      "kitewrights_starter",
+      "kitewrights_specialty",
+      "kitewrights_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "northwind_pilots",
+    "name": "Northwind Pilots",
+    "family": "Sky",
+    "description": "Slows the lead enemy. Bounces to nearby enemies. Slows flyers within range.",
+    "color": "#86ebd3",
+    "towers": [
+      "northwind_pilots_starter",
+      "northwind_pilots_specialty",
+      "northwind_pilots_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "halo_salvagers",
+    "name": "Halo Salvagers",
+    "family": "Sky",
+    "description": "Fast repeat fire. Reduces the target’s armor. Splash against clustered flyers.",
+    "color": "#eb86e6",
+    "towers": [
+      "halo_salvagers_starter",
+      "halo_salvagers_specialty",
+      "halo_salvagers_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "ashwing_caravan",
+    "name": "Ashwing Caravan",
+    "family": "Sky",
+    "description": "Burns targets over time. Clusters take splash damage. Long-range anti-air.",
+    "color": "#c9eb86",
+    "towers": [
+      "ashwing_caravan_starter",
+      "ashwing_caravan_specialty",
+      "ashwing_caravan_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "aster_observatory",
+    "name": "Aster Observatory",
+    "family": "Sky",
+    "description": "Long-reach marksman. Concentrated boss fire. Slows flyers within range.",
+    "color": "#86aceb",
+    "towers": [
+      "aster_observatory_starter",
+      "aster_observatory_specialty",
+      "aster_observatory_air"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "frost_gull_alliance",
+    "name": "Frost Gull Alliance",
+    "family": "Sky",
+    "description": "Slows the lead enemy. Heavy shots and armor control. Rapid tracking against flyers.",
+    "color": "#eb8690",
+    "towers": [
+      "frost_gull_alliance_starter",
+      "frost_gull_alliance_specialty",
+      "frost_gull_alliance_air"
+    ],
+    "enabled": true
+  }
+]

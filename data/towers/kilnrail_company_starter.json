@@ -1,0 +1,22 @@
+{
+  "id": "kilnrail_company_starter",
+  "name": "Rail Canister",
+  "role": "Burns targets over time",
+  "target": "both",
+  "visual": "mortar",
+  "enabled": true,
+  "cost": 12,
+  "range": 5.22,
+  "damage": 13.44,
+  "cooldown": 0.65,
+  "damage_type": "magic",
+  "burn_damage": 10,
+  "burn_time": 2.0,
+  "upgrade": {
+    "cost": 247,
+    "range": 6.02,
+    "damage": 228.48,
+    "cooldown": 0.24,
+    "burn_damage": 90
+  }
+}

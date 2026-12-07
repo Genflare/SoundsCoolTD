@@ -1,0 +1,22 @@
+{
+  "id": "indigo_ferrymen_specialty",
+  "name": "Indigo Brake",
+  "role": "Slows the lead enemy",
+  "target": "both",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 50,
+  "range": 6.8,
+  "damage": 132.0,
+  "cooldown": 0.685,
+  "damage_type": "magic",
+  "slow": 0.3,
+  "slow_time": 1.55,
+  "upgrade": {
+    "cost": 369,
+    "range": 7.0,
+    "damage": 253.71,
+    "cooldown": 0.349,
+    "slow": 0.39
+  }
+}

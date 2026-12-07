@@ -1,0 +1,19 @@
+{
+  "id": "moonwater_company_air",
+  "name": "Moon Kite",
+  "role": "Long-range anti-air",
+  "target": "air",
+  "visual": "spire",
+  "enabled": true,
+  "cost": 52,
+  "range": 9.03,
+  "damage": 91.26,
+  "cooldown": 0.78,
+  "damage_type": "pierce",
+  "upgrade": {
+    "cost": 266,
+    "range": 10.23,
+    "damage": 821.34,
+    "cooldown": 0.398
+  }
+}
